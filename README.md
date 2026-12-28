@@ -82,9 +82,10 @@ giant-apps/
   git push
   ```
 
-- **GitHub Pages 根目錄 repo**：`gw670108-cpu/gw670108-cpu.github.io`（公開）只放兩樣東西：
+- **GitHub Pages 根目錄 repo**：`gw670108-cpu/gw670108-cpu.github.io`（公開）只放幾樣東西：
   - `robots.txt`：搜尋引擎只讀取網域根目錄的 `/robots.txt`，這裡指向本頁的 sitemap 並阻擋 APK 被當網頁收錄。
   - `index.html`：把 `https://gw670108-cpu.github.io/` 自動轉址到 `https://gw670108-cpu.github.io/giant-apps/`（短網址）。
+  - `<IndexNow 金鑰>.txt`：IndexNow 網域層級金鑰檔（`https://gw670108-cpu.github.io/f7b8e8d631c711053568d84c1297809f.txt`），用來提交根目錄與 `/giant-apps/` 兩個網址。
 - **Netlify**：把 `giant-apps` 資料夾拖進 Netlify Drop，或連結 Git repo（Build command 留空、Publish directory 設為 `giant-apps` 或 `.`）。
 - **Cloudflare Pages**：直接上傳 `giant-apps/` 資料夾，或連結 Git repo（Framework preset：None）。
 - **任何靜態主機**：把 `giant-apps/` 內的檔案上傳到網站根目錄即可（Apache / Nginx / cPanel 皆可）。
@@ -152,14 +153,17 @@ giant-apps/
 - 全站文字都在 HTML 內（非 JS 產生），只有一個 `h1`，圖片有 `alt`、`width`、`height`。
 
 ### IndexNow（Bing／Yandex／Seznam／Naver 等）
-金鑰檔：`f7b8e8d631c711053568d84c1297809f.txt`（內容就是金鑰；公開是正常設計，**不要刪除**，否則 IndexNow 會失效）。已提交首頁；之後更新內容可再推送一次：
+金鑰檔：`f7b8e8d631c711053568d84c1297809f.txt`（內容就是金鑰；公開是正常設計，**不要刪除**）。兩個 repo 都有這個檔：`giant-apps/` 內的一份供子路徑驗證，根目錄 repo `gw670108-cpu.github.io` 的一份供整個網域驗證。已提交 `https://gw670108-cpu.github.io/giant-apps/` 與 `https://gw670108-cpu.github.io/`；之後更新內容可再推送一次：
 
 ```powershell
 $body = @{
   host = "gw670108-cpu.github.io"
   key = "f7b8e8d631c711053568d84c1297809f"
-  keyLocation = "https://gw670108-cpu.github.io/giant-apps/f7b8e8d631c711053568d84c1297809f.txt"
-  urlList = @("https://gw670108-cpu.github.io/giant-apps/")
+  keyLocation = "https://gw670108-cpu.github.io/f7b8e8d631c711053568d84c1297809f.txt"
+  urlList = @(
+    "https://gw670108-cpu.github.io/giant-apps/",
+    "https://gw670108-cpu.github.io/"
+  )
 } | ConvertTo-Json
 Invoke-RestMethod -Uri "https://api.indexnow.org/indexnow" -Method Post -ContentType "application/json; charset=utf-8" -Body $body
 ```
