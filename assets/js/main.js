@@ -6,10 +6,12 @@
   'use strict';
 
   /* ---------------------------------------------------------------------
-     網站基本設定：上線前請把 email 改成實際收件信箱
+     網站基本設定：聯絡信箱與 LINE ID（改這裡就能同步更新全站連結）
      --------------------------------------------------------------------- */
   const SITE_CONFIG = {
-    email: 'hello@giantapps.tw'
+    email: 'gw670108@gmail.com',
+    lineId: 'gw670108',
+    lineUrl: 'https://line.me/ti/p/~gw670108'
   };
 
   const $ = (selector, root) => (root || document).querySelector(selector);
@@ -17,10 +19,14 @@
   const pad2 = (n) => String(n).padStart(2, '0');
   const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ----- Email、年份同步 ----- */
+  /* ----- Email、LINE、年份同步 ----- */
   $$('.js-email').forEach((el) => {
     el.textContent = SITE_CONFIG.email;
     el.setAttribute('href', 'mailto:' + SITE_CONFIG.email);
+  });
+
+  $$('.js-line').forEach((el) => {
+    el.setAttribute('href', SITE_CONFIG.lineUrl);
   });
 
   const yearEl = $('#year');
@@ -65,20 +71,26 @@
     }
   }
 
-  $$('[data-copy-email]').forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      const ok = await copyText(SITE_CONFIG.email);
-      showToast(ok ? '已複製 Email：' + SITE_CONFIG.email : '複製失敗，請手動複製 Email');
-      if (ok) {
-        const label = btn.querySelector('span');
-        if (label) {
-          const original = label.textContent;
-          label.textContent = '已複製';
-          window.setTimeout(() => { label.textContent = original; }, 1800);
+  function bindCopyButton(selector, getValue, label) {
+    $$(selector).forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const value = getValue();
+        const ok = await copyText(value);
+        showToast(ok ? '已複製 ' + label + '：' + value : '複製失敗，請手動複製 ' + label);
+        if (ok) {
+          const text = btn.querySelector('span');
+          if (text) {
+            const original = text.textContent;
+            text.textContent = '已複製';
+            window.setTimeout(() => { text.textContent = original; }, 1800);
+          }
         }
-      }
+      });
     });
-  });
+  }
+
+  bindCopyButton('[data-copy-email]', () => SITE_CONFIG.email, 'Email');
+  bindCopyButton('[data-copy-line]', () => SITE_CONFIG.lineId, 'LINE ID');
 
   /* ---------------------------------------------------------------------
      頁首：滾動狀態、進度條、回到頁首

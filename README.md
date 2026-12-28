@@ -55,9 +55,8 @@ giant-apps/
 
 ## 3. 上線前必改清單
 
-1. **聯絡信箱是佔位信箱**：`hello@giantapps.tw` 是製作時填入的預設值，上線前請改成實際收件信箱。
-   - `assets/js/main.js` → `SITE_CONFIG.email`（會同步更新頁面上所有 `.js-email` 的文字與 `mailto:` 連結）。
-   - `index.html` → 頁尾／表單提示／直接來信連結的靜態文字、JSON-LD 的 `"email"` 也建議一併搜尋取代。
+> 聯絡方式（已設定）：Email `gw670108@gmail.com`、LINE ID `gw670108`（好友連結 `https://line.me/ti/p/~gw670108`）。要更換時，改 `assets/js/main.js` 的 `SITE_CONFIG`（`email`／`lineId`／`lineUrl`）即可同步更新全站連結；`index.html` 內靜態文字與 JSON-LD 也請一併搜尋取代。
+
 1. **網域**：目前線上網址是 GitHub Pages 的 `https://gw670108-cpu.github.io/giant-apps/`，已寫入 `index.html` 的 `canonical`、`og:url`、`og:image`、`twitter:image` 與 JSON-LD `url`。日後改用自訂網域（例如 `giantapps.tw`）時，請把 `index.html` 內這 5 處網址一起換掉，並在 repo 的 Settings → Pages 設定 Custom domain。
 2. **社群分享網址已是完整網址**：`og:image`、`twitter:image` 已指向 `https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png`（1200×630）。若改了網域，記得同步更新。
 3. **補上隱私權政策／服務條款頁面**：目前沒有隱私權頁面；若要把 Android App 上架 Google Play，或網站會投放廣告、收集分析數據，請先補上。
@@ -95,8 +94,8 @@ giant-apps/
 | 產品作品 | 深色區塊＋ Windows／Android 分頁（支援滑鼠與鍵盤 `←` `→` `Home` `End`）。Windows 分頁：6 張截圖縮圖切換、上／下一張循環播放、點大圖或右上角放大鈕開啟燈箱（`Esc` 關閉、`←` `→` 切換、可點背景關閉、焦點還原）。Android 分頁：APK 直接下載、功能清單、方案說明、預約 Windows 版示範（帶入表單）。 |
 | 更多作品 | 「NEXT UP」區塊文案與 CTA 可日後直接複製卡片新增作品。 |
 | 合作流程／關於／FAQ | 4 步驟流程、價值觀卡片、5 題 FAQ（一次只展開一題）。 |
-| 聯絡表單 | **無後端**。送出時驗證必填欄位，組成需求內容後以 `mailto:` 開啟使用者的郵件程式（收件人為 `SITE_CONFIG.email`）；同時在表單下方顯示狀態與「複製需求內容」按鈕。若複製 API 不可用，會自動選取需求內容並提示按 `Ctrl+C`／`⌘+C`。 |
-| 其他 | 複製 Email、回到頁首按鈕、Toast 提示、跳至主要內容（skip link）、`prefers-reduced-motion` 減少動態效果、JSON-LD 結構化資料。 |
+| 聯絡表單 | **無後端**。送出時驗證必填欄位，組成需求內容後以 `mailto:` 開啟使用者的郵件程式（收件人為 `SITE_CONFIG.email`，即 `gw670108@gmail.com`）；同時在表單下方顯示狀態與「複製需求內容」按鈕。若複製 API 不可用，會自動選取需求內容並提示按 `Ctrl+C`／`⌘+C`。表單下方的備註也提供 Email 與 LINE 連結。 |
+| 其他 | 聯絡區可直接複製 Email 與 LINE ID（`gw670108`），LINE ID 另連到好友連結 `https://line.me/ti/p/~gw670108`；頁尾同步列出 Email 與 LINE；回到頁首按鈕、Toast 提示、跳至主要內容（skip link）、`prefers-reduced-motion` 減少動態效果、JSON-LD 結構化資料（含 `email` 與 LINE `sameAs`）。 |
 
 ### 想改成「站內收信」？
 
@@ -125,9 +124,10 @@ giant-apps/
 
 ## 7. 檢查清單（發佈前）
 
-- [ ] 已把 `SITE_CONFIG.email` 與 `index.html` 內的信箱改為實際信箱（搜尋 `hello@giantapps.tw`）。
+- [x] 全站聯絡方式已改為實際 Email `gw670108@gmail.com` 與 LINE ID `gw670108`，且沒有殘留舊佔位信箱（可搜尋 `hello@giantapps.tw` 確認）。
 - [x] `og:url`、`og:image`、`twitter:image`、`canonical` 已改為完整線上網址（`https://gw670108-cpu.github.io/giant-apps/`）。
 - [ ] 已確認 APK 下載連結與版本文字一致（`assets/downloads/baiye-warehouse-v1.2.1.apk`）。
 - [ ] 已在手機（iOS Safari／Android Chrome）與桌機瀏覽器實際看過版面、選單、表單與燈箱。
 - [ ] 若要上架 Google Play，已補上隱私權政策頁與正式網域。
-- [ ] 用真實信箱測試過表單：送出後郵件程式的收件人、主旨、內容是否正確。
+- [ ] 用真實信箱測試過表單：送出後郵件程式的收件人、主旨、內容是否正確（收件人應為 `gw670108@gmail.com`）。
+- [ ] 已用 LINE 搜尋 ID `gw670108` 或開啟好友連結，確認可以加到正確的帳號。

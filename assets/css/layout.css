@@ -462,7 +462,14 @@
 }
 
 .contact-direct {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
   margin-bottom: 30px;
+}
+
+.contact-item {
+  min-width: 0;
 }
 
 .contact-direct-label {
