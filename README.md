@@ -33,6 +33,9 @@ giant-apps/
 ├─ index.html                     # 單頁內容：SVG icon sprite、Hero、服務、百業倉儲、流程、關於、FAQ、聯絡、頁尾
 ├─ README.md
 ├─ .nojekyll                      # 告訴 GitHub Pages 不要跑 Jekyll，原樣發佈靜態檔
+├─ robots.txt                     # 允許收錄、阻擋 APK 被當網頁收錄，並指向 sitemap
+├─ sitemap.xml                    # 網站地圖（含 8 張圖片的 image sitemap）
+├─ f7b8e8d631c711053568d84c1297809f.txt   # IndexNow 金鑰檔（公開驗證用，勿隨意刪除）
 └─ assets/
    ├─ css/
    │  ├─ base.css                # 設計變數、基礎樣式、按鈕、頁首、行動選單、跑馬燈
@@ -43,7 +46,8 @@ giant-apps/
    ├─ js/
    │  └─ main.js                 # 選單、滾動效果、平台分頁、畫廊與燈箱、表單寄信、複製、FAQ
    ├─ img/
-   │  ├─ logo-mark.svg / favicon.svg
+   │  ├─ logo-mark.svg / favicon.svg / apple-touch-icon.png
+   │  ├─ logo-512.png            # 512px 品牌標誌 PNG（JSON-LD Organization logo 用）
    │  ├─ baiye-icon.png          # 百業倉儲 App 圖示（512px）
    │  ├─ og-cover.png            # 1200×630 社群分享封面
    │  └─ work/*.webp             # 6 張 Windows 版實拍截圖（1200px 寬）
@@ -116,7 +120,7 @@ giant-apps/
 - **Windows 版截圖**：`deepseek-harness/default-workspace/inventory-app/docs/` 的實拍 PNG，轉成 1200px 寬 WebP（quality 84）放在 `assets/img/work/`，檔名：`dashboard`、`products`、`sale-variant`、`stocktake`、`sales`、`settings`。
 - **Android APK**：`百業倉儲-v1.2.1/百業倉儲-v1.2.1.apk`，重新命名為 `assets/downloads/baiye-warehouse-v1.2.1.apk`（4,145,022 bytes）。版本資訊：v1.2.1、Android 7.0（API 24）以上、套件名稱 `com.baiye.warehouse`。
 - **App 圖示**：`百業倉儲-v1.2.1/store-icon-512.png` → `assets/img/baiye-icon.png`。
-- **品牌標誌／favicon／OG 封面**：本站自製（`logo-mark.svg`、`favicon.svg`、`og-cover.png` 1200×630）。
+- **品牌標誌／favicon／OG 封面**：本站自製（`logo-mark.svg`、`favicon.svg`、`logo-512.png`、`apple-touch-icon.png`、`og-cover.png` 1200×630）。
 - **字體**：Google Fonts 的 Archivo 與 Noto Sans TC（SIL Open Font License）。沒有網路時會退回系統字體（微軟正黑體／PingFang TC 等），版面仍可正常使用。
 - **內容依據**：Windows 版 `README.md`（Windows 10／11 64 位元、SQLite、ZIP 備份、CSV 匯出、USB／藍牙掃描器）與 Android `百業倉儲-v1.2.1/交付說明.md`（免費版 10 款商品上限、專業版解鎖無限商品／商品照片／CSV 匯出、JSON 備份還原、離線使用、相機掃碼）。
 
@@ -131,3 +135,40 @@ giant-apps/
 - [ ] 若要上架 Google Play，已補上隱私權政策頁與正式網域。
 - [ ] 用真實信箱測試過表單：送出後郵件程式的收件人、主旨、內容是否正確（收件人應為 `gw670108@gmail.com`）。
 - [ ] 已用 LINE 搜尋 ID `gw670108` 或開啟好友連結，確認可以加到正確的帳號。
+- [x] 已提交 IndexNow（Bing 等搜尋引擎）；Google 需依「第 8 節」用你的 Google 帳號完成 Search Console 驗證與提交 sitemap。
+
+---
+
+## 8. 讓搜尋引擎收錄（SEO）
+
+### 已經內建
+- `title`、`description`、`keywords`、`robots`（`index, follow, max-image-preview:large`）、`googlebot`、`canonical`。
+- Open Graph／Twitter Card：`og:url`、`og:image`（1200×630 絕對網址）、`og:image:alt`、`twitter:image:alt`。
+- JSON-LD 結構化資料（`@graph`）：`Organization`（含 logo、email、LINE）、`WebSite`、`WebPage`、`SoftwareApplication`（百業倉儲，含版本、作業系統、功能清單、APK 下載網址）、`FAQPage`（5 題，與頁面文字一致）。
+- `sitemap.xml`（含圖片 sitemap，8 張圖）、`robots.txt`（阻擋 APK 被當成網頁收錄）、`apple-touch-icon.png`。
+- 全站文字都在 HTML 內（非 JS 產生），只有一個 `h1`，圖片有 `alt`、`width`、`height`。
+
+### IndexNow（Bing／Yandex／Seznam／Naver 等）
+金鑰檔：`f7b8e8d631c711053568d84c1297809f.txt`（內容就是金鑰；公開是正常設計，**不要刪除**，否則 IndexNow 會失效）。已提交首頁；之後更新內容可再推送一次：
+
+```powershell
+$body = @{
+  host = "gw670108-cpu.github.io"
+  key = "f7b8e8d631c711053568d84c1297809f"
+  keyLocation = "https://gw670108-cpu.github.io/giant-apps/f7b8e8d631c711053568d84c1297809f.txt"
+  urlList = @("https://gw670108-cpu.github.io/giant-apps/")
+} | ConvertTo-Json
+Invoke-RestMethod -Uri "https://api.indexnow.org/indexnow" -Method Post -ContentType "application/json; charset=utf-8" -Body $body
+```
+
+### Google（需要你的 Google 帳號手動做一次）
+Google 沒有匿名提交 API，請用你的 Google 帳號完成（約 3 分鐘）：
+
+1. 開啟 <https://search.google.com/search-console>，點「新增資源」→ 選「**網址前置字元**」→ 輸入 `https://gw670108-cpu.github.io/giant-apps/`。
+2. 驗證方式選「**HTML 標記**」，複製 Google 給的 `<meta name="google-site-verification" content="...">`。
+3. 把那段貼到 `index.html` 的 `<head>` 裡（建議放在 `<meta name="robots">` 下方），在 `giant-apps/` 執行 `git add -A`、`git commit -m "Add Google Search Console verification"`、`git push`。
+4. 等 1～2 分鐘後回到 Search Console 按「驗證」。
+5. 左側「Sitemaps」→ 輸入 `sitemap.xml` → 提交。
+6. （選用）上方搜尋框貼上 `https://gw670108-cpu.github.io/giant-apps/` →「要求建立索引」。
+
+之後每天可在 Search Console 的「網頁索引」查看收錄進度（通常數天到數週）。Bing 也可在 <https://www.bing.com/webmasters> 用相同方式新增網站（直接匯入 Search Console 即可）。

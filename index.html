@@ -5,11 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>巨人應用 GIANT APPS｜網站架設・App 開發・百業倉儲</title>
   <meta name="description" content="巨人應用專注網站架設、App 開發與客製化系統，從需求規劃、設計、開發到上線維運一手包辦。目前推出 Windows 與 Android 雙平台《百業倉儲》，更多作品陸續登場。">
+  <meta name="keywords" content="巨人應用,GIANT APPS,網站架設,App開發,客製化系統,百業倉儲,庫存管理系統,進銷存,盤點,條碼掃描,Windows,Android">
   <meta name="author" content="巨人應用 GIANT APPS">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#F6F2E9">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="canonical" href="https://gw670108-cpu.github.io/giant-apps/">
+  <link rel="alternate" type="application/xml" title="Sitemap" href="https://gw670108-cpu.github.io/giant-apps/sitemap.xml">
 
   <!-- Open Graph／社群分享預覽（使用正式線上網址） -->
   <meta property="og:type" content="website">
@@ -19,12 +24,15 @@
   <meta property="og:title" content="巨人應用 GIANT APPS｜把好點子，做成真正好用的網站與 App。">
   <meta property="og:description" content="網站架設・App 開發・客製化系統。目前推出 Windows 與 Android 雙平台《百業倉儲》，更多作品陸續登場。">
   <meta property="og:image" content="https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="巨人應用 GIANT APPS｜網站架設・App 開發・百業倉儲">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="巨人應用 GIANT APPS｜網站架設・App 開發">
   <meta name="twitter:description" content="從需求規劃、設計、開發到上線維運，把好點子做成真正好用的產品。">
   <meta name="twitter:image" content="https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png">
+  <meta name="twitter:image:alt" content="巨人應用 GIANT APPS｜網站架設・App 開發・百業倉儲">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,19 +47,105 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "巨人應用",
-    "alternateName": "GIANT APPS",
-    "url": "https://gw670108-cpu.github.io/giant-apps/",
-    "description": "網站架設、App 開發與客製化系統開發團隊，推出 Windows 與 Android 雙平台《百業倉儲》。",
-    "email": "gw670108@gmail.com",
-    "sameAs": ["https://line.me/ti/p/~gw670108"],
-    "knowsAbout": ["網站架設", "App 開發", "客製化系統", "UI/UX 設計", "百業倉儲"],
-    "makesOffer": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "網站架設" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "App 開發" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "客製化系統" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "設計與維運" } }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://gw670108-cpu.github.io/giant-apps/#organization",
+        "name": "巨人應用",
+        "alternateName": "GIANT APPS",
+        "url": "https://gw670108-cpu.github.io/giant-apps/",
+        "description": "網站架設、App 開發與客製化系統開發團隊，推出 Windows 與 Android 雙平台《百業倉儲》。",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://gw670108-cpu.github.io/giant-apps/assets/img/logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "gw670108@gmail.com",
+        "sameAs": ["https://line.me/ti/p/~gw670108"],
+        "knowsAbout": ["網站架設", "App 開發", "客製化系統", "UI/UX 設計", "百業倉儲"],
+        "makesOffer": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "網站架設" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "App 開發" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "客製化系統" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "設計與維運" } }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://gw670108-cpu.github.io/giant-apps/#website",
+        "url": "https://gw670108-cpu.github.io/giant-apps/",
+        "name": "巨人應用 GIANT APPS",
+        "alternateName": "GIANT APPS",
+        "description": "巨人應用官方網站：網站架設、App 開發、客製化系統，以及 Windows 與 Android 雙平台《百業倉儲》。",
+        "inLanguage": "zh-Hant-TW",
+        "publisher": { "@id": "https://gw670108-cpu.github.io/giant-apps/#organization" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://gw670108-cpu.github.io/giant-apps/#webpage",
+        "url": "https://gw670108-cpu.github.io/giant-apps/",
+        "name": "巨人應用 GIANT APPS｜網站架設・App 開發・百業倉儲",
+        "description": "巨人應用專注網站架設、App 開發與客製化系統，從需求規劃、設計、開發到上線維運一手包辦。目前推出 Windows 與 Android 雙平台《百業倉儲》，更多作品陸續登場。",
+        "inLanguage": "zh-Hant-TW",
+        "isPartOf": { "@id": "https://gw670108-cpu.github.io/giant-apps/#website" },
+        "about": { "@id": "https://gw670108-cpu.github.io/giant-apps/#organization" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png",
+          "width": 1200,
+          "height": 630
+        },
+        "datePublished": "2026-12-28",
+        "dateModified": "2026-12-28"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://gw670108-cpu.github.io/giant-apps/#baiye-warehouse",
+        "name": "百業倉儲",
+        "alternateName": "BAIYE WAREHOUSE",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows 10、Windows 11、Android 7.0 以上",
+        "softwareVersion": "1.2.1",
+        "description": "為實體門市打造的離線庫存與銷售管理工具。從商品建檔、顏色尺碼庫存、銷售結帳、盤點到低庫存通知，Windows 與 Android 雙平台一次到位。",
+        "url": "https://gw670108-cpu.github.io/giant-apps/#work",
+        "image": "https://gw670108-cpu.github.io/giant-apps/assets/img/baiye-icon.png",
+        "downloadUrl": "https://gw670108-cpu.github.io/giant-apps/assets/downloads/baiye-warehouse-v1.2.1.apk",
+        "featureList": ["顏色 × 尺碼矩陣", "銷售結帳", "盤點作業", "低庫存通知", "條碼掃描", "備份與匯出"],
+        "publisher": { "@id": "https://gw670108-cpu.github.io/giant-apps/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://gw670108-cpu.github.io/giant-apps/#faq",
+        "isPartOf": { "@id": "https://gw670108-cpu.github.io/giant-apps/#webpage" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "我只有粗略的想法，還沒有完整規格，可以合作嗎？",
+            "acceptedAnswer": { "@type": "Answer", "text": "當然可以。多數專案都是從「一個痛點」開始的。我們會透過訪談幫你整理需求，再一起決定第一階段該做什麼、哪些可以放到下一階段，不需要等你寫出完整規格書才開始。" }
+          },
+          {
+            "@type": "Question",
+            "name": "網站和 App 可以一起規劃嗎？",
+            "acceptedAnswer": { "@type": "Answer", "text": "可以。先做網站還是先做 App，取決於你的使用者習慣與預算。我們會協助你排出優先順序，也能讓兩邊共用同一套資料與後台，避免之後還要重新串接。" }
+          },
+          {
+            "@type": "Question",
+            "name": "百業倉儲可以改成適合我的行業，或加入新功能嗎？",
+            "acceptedAnswer": { "@type": "Answer", "text": "可以討論。百業倉儲目前的架構以零售與鞋業的庫存、銷售、盤點流程為主；客製化會先評估範圍、時程與後續維護方式，再提供對你最合適的建議。" }
+          },
+          {
+            "@type": "Question",
+            "name": "大概需要多少預算與時間？",
+            "acceptedAnswer": { "@type": "Answer", "text": "依功能範圍、平台數量與整合需求而定。聊過需求後，我們會提供清楚的範圍、報價與時程，不會先開一個模糊的價格，也不會在過程中突然追加。" }
+          },
+          {
+            "@type": "Question",
+            "name": "專案完成後，還能請你們修改或維護嗎？",
+            "acceptedAnswer": { "@type": "Answer", "text": "可以。我們提供上線後的調整、除錯、版本更新與延伸開發；合作方式可依需求採單次專案、按月維護或長期技術夥伴，一開始就會把維護方式說明白。" }
+          }
+        ]
+      }
     ]
   }
   </script>

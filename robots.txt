@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+# 百業倉儲 Android APK 不需要被搜尋引擎當成網頁收錄，但仍可被下載
+Disallow: /giant-apps/assets/downloads/
+
 Sitemap: https://gw670108-cpu.github.io/giant-apps/sitemap.xml
