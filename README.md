@@ -1,0 +1,133 @@
+# 巨人應用 GIANT APPS｜官方網站
+
+巨人應用的官方形象網站：介紹網站架設、App 開發、客製化系統、設計與維運等服務，以及目前推出的 **Windows／Android 雙平台《百業倉儲》**，並預留「更多作品陸續登場」的區塊。
+
+全站是 **純靜態單頁網站**（HTML + CSS + JavaScript），沒有建置步驟、沒有 npm 套件，也不需要後端；用瀏覽器直接開 `index.html` 或放到任何靜態主機即可。
+
+- **線上網址（公開）**：<https://gw670108-cpu.github.io/giant-apps/>
+- **GitHub 儲存庫**：<https://github.com/gw670108-cpu/giant-apps>
+
+---
+
+## 1. 快速預覽
+
+- **線上版**：直接開啟 <https://gw670108-cpu.github.io/giant-apps/>（由 GitHub Pages 提供，任何人皆可瀏覽）。
+- **直接開啟**：雙擊 `index.html`。
+- **本機伺服器（建議）**：
+
+  ```powershell
+  cd giant-apps
+  python -m http.server 4173
+  ```
+
+  然後打開 <http://localhost:4173>。
+
+> 用 `http://localhost` 或線上網址時，複製 Email／需求內容的剪貼簿功能（Clipboard API）可以正常運作；用 `file://` 開啟時會自動退回備援方式。
+
+---
+
+## 2. 目錄結構
+
+```
+giant-apps/
+├─ index.html                     # 單頁內容：SVG icon sprite、Hero、服務、百業倉儲、流程、關於、FAQ、聯絡、頁尾
+├─ README.md
+├─ .nojekyll                      # 告訴 GitHub Pages 不要跑 Jekyll，原樣發佈靜態檔
+└─ assets/
+   ├─ css/
+   │  ├─ base.css                # 設計變數、基礎樣式、按鈕、頁首、行動選單、跑馬燈
+   │  ├─ hero.css                # 首頁主視覺、雙平台裝置 mockup、App 畫面（container query 等比縮放）
+   │  ├─ sections.css            # 服務卡片、產品作品／平台分頁、功能矩陣、合作流程
+   │  ├─ layout.css              # 關於、FAQ、聯絡表單、頁尾、浮動按鈕、Toast、燈箱
+   │  └─ responsive.css          # 中斷點（980 / 860 / 760 / 620 / 560px）與 prefers-reduced-motion
+   ├─ js/
+   │  └─ main.js                 # 選單、滾動效果、平台分頁、畫廊與燈箱、表單寄信、複製、FAQ
+   ├─ img/
+   │  ├─ logo-mark.svg / favicon.svg
+   │  ├─ baiye-icon.png          # 百業倉儲 App 圖示（512px）
+   │  ├─ og-cover.png            # 1200×630 社群分享封面
+   │  └─ work/*.webp             # 6 張 Windows 版實拍截圖（1200px 寬）
+   └─ downloads/
+      └─ baiye-warehouse-v1.2.1.apk   # 百業倉儲 Android v1.2.1（約 4 MB）
+```
+
+---
+
+## 3. 上線前必改清單
+
+1. **聯絡信箱是佔位信箱**：`hello@giantapps.tw` 是製作時填入的預設值，上線前請改成實際收件信箱。
+   - `assets/js/main.js` → `SITE_CONFIG.email`（會同步更新頁面上所有 `.js-email` 的文字與 `mailto:` 連結）。
+   - `index.html` → 頁尾／表單提示／直接來信連結的靜態文字、JSON-LD 的 `"email"` 也建議一併搜尋取代。
+1. **網域**：目前線上網址是 GitHub Pages 的 `https://gw670108-cpu.github.io/giant-apps/`，已寫入 `index.html` 的 `canonical`、`og:url`、`og:image`、`twitter:image` 與 JSON-LD `url`。日後改用自訂網域（例如 `giantapps.tw`）時，請把 `index.html` 內這 5 處網址一起換掉，並在 repo 的 Settings → Pages 設定 Custom domain。
+2. **社群分享網址已是完整網址**：`og:image`、`twitter:image` 已指向 `https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png`（1200×630）。若改了網域，記得同步更新。
+3. **補上隱私權政策／服務條款頁面**：目前沒有隱私權頁面；若要把 Android App 上架 Google Play，或網站會投放廣告、收集分析數據，請先補上。
+4. **Windows 版下載**：目前工作區沒有 Windows 安裝檔，因此 Windows 版以「實拍畫面 + 預約 Windows 版示範（帶入表單）」呈現。日後有安裝檔時，可放到 `assets/downloads/`，再在 Windows 分頁加入下載按鈕。
+5. **Android 版本更新**：替換 `assets/downloads/` 的 APK 檔名與版本（HTML 內的 `v1.2.1` 文字、`data-*`、`android-meta`、JSON-LD），並同步更新 `a[download]` 的檔名。
+
+---
+
+## 4. 部署方式
+
+整包 `giant-apps/` 就是網站根目錄，無需建置指令，發佈目錄選根目錄即可：
+
+- **GitHub Pages（目前已使用）**：repo 為 `gw670108-cpu/giant-apps`（公開），`main` 分支根目錄已開啟 Pages。更新網站只要在 `giant-apps/` 內提交並推送到 `main`，約 1～2 分鐘後自動生效：
+
+  ```powershell
+  cd giant-apps
+  git add -A
+  git commit -m "更新內容"
+  git push
+  ```
+
+- **Netlify**：把 `giant-apps` 資料夾拖進 Netlify Drop，或連結 Git repo（Build command 留空、Publish directory 設為 `giant-apps` 或 `.`）。
+- **Cloudflare Pages**：直接上傳 `giant-apps/` 資料夾，或連結 Git repo（Framework preset：None）。
+- **任何靜態主機**：把 `giant-apps/` 內的檔案上傳到網站根目錄即可（Apache / Nginx / cPanel 皆可）。
+
+---
+
+## 5. 互動與功能說明
+
+| 位置 | 行為 |
+| --- | --- |
+| 頁首導覽 | 桌機版（> 1020px）顯示完整導覽；≤ 1020px 切換為漢堡選單（含遮罩、`Esc` 關閉、點連結自動收合、鎖定背景捲動）。捲動時有進度條、列高縮小、目前區段高亮。 |
+| 首頁主視覺 | 左側文案＋右側 Windows 視窗畫面與 Android 手機 mockup（純 CSS/容器查詢繪製的百業倉儲介面示意）＋浮動徽章。 |
+| 服務卡片 | 4 張卡片（網站架設／App 開發／客製化系統／設計與維運）。點「聊聊…」會跳到聯絡區，**自動勾選對應主題**並高亮表單。 |
+| 產品作品 | 深色區塊＋ Windows／Android 分頁（支援滑鼠與鍵盤 `←` `→` `Home` `End`）。Windows 分頁：6 張截圖縮圖切換、上／下一張循環播放、點大圖或右上角放大鈕開啟燈箱（`Esc` 關閉、`←` `→` 切換、可點背景關閉、焦點還原）。Android 分頁：APK 直接下載、功能清單、方案說明、預約 Windows 版示範（帶入表單）。 |
+| 更多作品 | 「NEXT UP」區塊文案與 CTA 可日後直接複製卡片新增作品。 |
+| 合作流程／關於／FAQ | 4 步驟流程、價值觀卡片、5 題 FAQ（一次只展開一題）。 |
+| 聯絡表單 | **無後端**。送出時驗證必填欄位，組成需求內容後以 `mailto:` 開啟使用者的郵件程式（收件人為 `SITE_CONFIG.email`）；同時在表單下方顯示狀態與「複製需求內容」按鈕。若複製 API 不可用，會自動選取需求內容並提示按 `Ctrl+C`／`⌘+C`。 |
+| 其他 | 複製 Email、回到頁首按鈕、Toast 提示、跳至主要內容（skip link）、`prefers-reduced-motion` 減少動態效果、JSON-LD 結構化資料。 |
+
+### 想改成「站內收信」？
+
+目前表單靠 `mailto:`，使用者必須有設定郵件程式才會跳出寄信視窗。若希望訪客直接在網頁上送出，可以把 `contactForm` 的 submit 處理改成呼叫第三方表單服務（例如 Formspree、Getform、Netlify Forms、Cloudflare Pages Functions），或自行接 API。
+
+### 想改配色／字體
+
+所有設計變數集中在 `assets/css/base.css` 的 `:root`（`--ink`、`--paper`、`--orange`、`--gold`、`--teal`、字體、圓角、container 寬度等），改一處即可全站套用。各區段樣式依照 `index.html` 載入順序拆分在 `base.css` → `hero.css` → `sections.css` → `layout.css` → `responsive.css`。
+
+### 想改服務／產品內容
+
+所有文案都在 `index.html`，以註解標示區段（`===== Services =====`、`===== Work / Product =====` 等）。`data-interest` 連結的值需對應表單 `input[name="topic"]` 的 `value`；`data-message` 會在需求說明為空時預填。
+
+---
+
+## 6. 素材與資料來源
+
+- **Windows 版截圖**：`deepseek-harness/default-workspace/inventory-app/docs/` 的實拍 PNG，轉成 1200px 寬 WebP（quality 84）放在 `assets/img/work/`，檔名：`dashboard`、`products`、`sale-variant`、`stocktake`、`sales`、`settings`。
+- **Android APK**：`百業倉儲-v1.2.1/百業倉儲-v1.2.1.apk`，重新命名為 `assets/downloads/baiye-warehouse-v1.2.1.apk`（4,145,022 bytes）。版本資訊：v1.2.1、Android 7.0（API 24）以上、套件名稱 `com.baiye.warehouse`。
+- **App 圖示**：`百業倉儲-v1.2.1/store-icon-512.png` → `assets/img/baiye-icon.png`。
+- **品牌標誌／favicon／OG 封面**：本站自製（`logo-mark.svg`、`favicon.svg`、`og-cover.png` 1200×630）。
+- **字體**：Google Fonts 的 Archivo 與 Noto Sans TC（SIL Open Font License）。沒有網路時會退回系統字體（微軟正黑體／PingFang TC 等），版面仍可正常使用。
+- **內容依據**：Windows 版 `README.md`（Windows 10／11 64 位元、SQLite、ZIP 備份、CSV 匯出、USB／藍牙掃描器）與 Android `百業倉儲-v1.2.1/交付說明.md`（免費版 10 款商品上限、專業版解鎖無限商品／商品照片／CSV 匯出、JSON 備份還原、離線使用、相機掃碼）。
+
+---
+
+## 7. 檢查清單（發佈前）
+
+- [ ] 已把 `SITE_CONFIG.email` 與 `index.html` 內的信箱改為實際信箱（搜尋 `hello@giantapps.tw`）。
+- [x] `og:url`、`og:image`、`twitter:image`、`canonical` 已改為完整線上網址（`https://gw670108-cpu.github.io/giant-apps/`）。
+- [ ] 已確認 APK 下載連結與版本文字一致（`assets/downloads/baiye-warehouse-v1.2.1.apk`）。
+- [ ] 已在手機（iOS Safari／Android Chrome）與桌機瀏覽器實際看過版面、選單、表單與燈箱。
+- [ ] 若要上架 Google Play，已補上隱私權政策頁與正式網域。
+- [ ] 用真實信箱測試過表單：送出後郵件程式的收件人、主旨、內容是否正確。

@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>巨人應用 GIANT APPS｜網站架設・App 開發・百業倉儲</title>
+  <meta name="description" content="巨人應用專注網站架設、App 開發與客製化系統，從需求規劃、設計、開發到上線維運一手包辦。目前推出 Windows 與 Android 雙平台《百業倉儲》，更多作品陸續登場。">
+  <meta name="author" content="巨人應用 GIANT APPS">
+  <meta name="theme-color" content="#F6F2E9">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://gw670108-cpu.github.io/giant-apps/">
+
+  <!-- Open Graph／社群分享預覽（使用正式線上網址） -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="巨人應用 GIANT APPS">
+  <meta property="og:url" content="https://gw670108-cpu.github.io/giant-apps/">
+  <meta property="og:title" content="巨人應用 GIANT APPS｜把好點子，做成真正好用的網站與 App。">
+  <meta property="og:description" content="網站架設・App 開發・客製化系統。目前推出 Windows 與 Android 雙平台《百業倉儲》，更多作品陸續登場。">
+  <meta property="og:image" content="https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="巨人應用 GIANT APPS｜網站架設・App 開發">
+  <meta name="twitter:description" content="從需求規劃、設計、開發到上線維運，把好點子做成真正好用的產品。">
+  <meta name="twitter:image" content="https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/hero.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "巨人應用",
+    "alternateName": "GIANT APPS",
+    "url": "https://gw670108-cpu.github.io/giant-apps/",
+    "description": "網站架設、App 開發與客製化系統開發團隊，推出 Windows 與 Android 雙平台《百業倉儲》。",
+    "email": "hello@giantapps.tw",
+    "knowsAbout": ["網站架設", "App 開發", "客製化系統", "UI/UX 設計", "百業倉儲"],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "網站架設" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "App 開發" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "客製化系統" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "設計與維運" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<!-- ===== SVG icon sprite ===== -->
+<svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="icon-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L19.5 6.5"/></symbol>
+  <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="icon-browser" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18"/><circle cx="6.4" cy="6.5" r=".7" fill="currentColor" stroke="none"/><circle cx="8.8" cy="6.5" r=".7" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="icon-devices" viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M6 18h6M9 14v4"/><rect x="16" y="8" width="6" height="12" rx="1.8"/><path d="M18.5 17.5h1"/></symbol>
+  <symbol id="icon-system" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><path d="M17.5 14v7M14 17.5h7"/></symbol>
+  <symbol id="icon-layers" viewBox="0 0 24 24"><path d="M12 3 3.5 7.5 12 12l8.5-4.5L12 3Z"/><path d="m3.5 12 8.5 4.5 8.5-4.5"/><path d="m3.5 16.5 8.5 4.5 8.5-4.5"/></symbol>
+  <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></symbol>
+  <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M5 20v-6M12 20V6M19 20V11"/><path d="M3 20h18"/></symbol>
+  <symbol id="icon-box" viewBox="0 0 24 24"><path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z"/><path d="m4 7 8 4 8-4M12 11v10"/></symbol>
+  <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 6-2.5 6.5-2.5 8.5h17C20.5 15.5 18 15 18 9Z"/><path d="M10 21h4"/></symbol>
+  <symbol id="icon-scan" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></symbol>
+  <symbol id="icon-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/><path d="M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+  <symbol id="icon-clipboard" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="16" rx="2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 11h6M9 15h6M9 18.5h3"/></symbol>
+  <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
+  <symbol id="icon-send" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-6.5 18-4.5-7-7-4.5L21 3Z"/></symbol>
+  <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M20 15v5h-5M4 15v5h5"/></symbol>
+  <symbol id="icon-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.4"/><path d="M10.5 5h3M11 18.5h2"/></symbol>
+  <symbol id="icon-windows" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM12 4.3 21 3v8.5h-9zM3 12.5h7.5v7L3 18.5zM12 12.5h9V21l-9-1.2z"/></symbol>
+  <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2.2c.6 6 4 9.4 9.8 9.8-5.8.6-9.2 4-9.8 9.8-.6-5.8-4-9.2-9.8-9.8 5.8-.4 9.2-3.8 9.8-9.8Z"/></symbol>
+  <symbol id="icon-offline" viewBox="0 0 24 24"><path d="M12 3v10M8 9l4 4 4-4"/><path d="M5 12a7 7 0 0 0 14 0"/><path d="M12 19v3"/></symbol>
+</svg>
+
+<!-- ===== Header ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="巨人應用 GIANT APPS 首頁">
+      <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="46" height="46">
+      <span class="brand-text"><strong>巨人應用</strong><small>GIANT APPS</small></span>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="主要導覽">
+      <a class="nav-link" href="#services">服務項目</a>
+      <a class="nav-link" href="#work">產品作品</a>
+      <a class="nav-link" href="#process">合作流程</a>
+      <a class="nav-link" href="#about">關於我們</a>
+      <a class="nav-link" href="#faq">常見問題</a>
+      <a class="btn btn-sm btn-primary nav-cta" href="#contact">聯絡我們<svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="開啟選單">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<button class="nav-backdrop" id="navBackdrop" type="button" tabindex="-1" aria-label="關閉選單"></button>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow" data-reveal><span class="eyebrow-dot"></span>GIANT APPS<span class="eyebrow-slash">/</span>網站 × App × 系統</p>
+        <h1 class="hero-title" data-reveal style="--delay:.06s">把好點子，<br>做成<span class="hl">真正好用</span>的<br>網站與 App。</h1>
+        <p class="hero-lead" data-reveal style="--delay:.12s">巨人應用專注於網站架設、App 開發與客製化系統。從需求梳理、介面設計到上線維運，我們用務實的腳步，把每個想法做成可靠的產品。目前推出 <strong>Windows 與 Android 版《百業倉儲》</strong>，更多作品將陸續登場。</p>
+        <div class="hero-actions" data-reveal style="--delay:.18s">
+          <a class="btn btn-primary btn-lg" href="#contact">聊聊你的需求<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+          <a class="btn btn-outline btn-lg" href="#work"><span class="play-dot" aria-hidden="true"></span>看看百業倉儲</a>
+        </div>
+        <div class="hero-facts" data-reveal style="--delay:.24s">
+          <div class="hero-fact"><strong>2 平台</strong><span>Windows＋Android<br>雙平台到位</span></div>
+          <div class="hero-fact"><strong>離線優先</strong><span>沒網路也能<br>完成日常作業</span></div>
+          <div class="hero-fact"><strong>單一窗口</strong><span>從規劃到上線<br>不必層層轉包</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art" data-reveal style="--delay:.15s" role="img" aria-label="百業倉儲 Windows 與 Android 雙平台介面預覽">
+        <div class="hero-art-grid" aria-hidden="true"></div>
+        <div class="hero-disc" aria-hidden="true"></div>
+        <span class="hero-bigword" aria-hidden="true">GIANT</span>
+
+        <div class="hero-window" aria-hidden="true">
+          <div class="hero-window-bar">
+            <span class="window-dots"><i></i><i></i><i></i></span>
+            <span class="hero-window-title">百業倉儲 <em>/</em> 儀表板</span>
+            <span class="hero-window-tag">Windows 版</span>
+          </div>
+          <img src="assets/img/work/dashboard.webp" alt="" width="1200" height="803">
+        </div>
+
+        <div class="hero-phone" aria-hidden="true">
+          <div class="phone-frame">
+            <span class="phone-notch"></span>
+            <div class="phone-screen">
+              <div class="app-screen">
+                <div class="app-status"><span>9:41</span><span class="app-status-icons"><i></i><i></i><i></i></span></div>
+                <div class="app-top">
+                  <div class="app-brand"><img src="assets/img/baiye-icon.png" alt=""><span><b>百業倉儲</b><small>BAIYE WAREHOUSE</small></span></div>
+                  <div class="app-bell"><svg class="icon" viewBox="0 0 24 24"><use href="#icon-bell"></use></svg><i>12</i></div>
+                </div>
+                <div class="app-body">
+                  <div class="app-heading">
+                    <div><h3>儀表板</h3><p>快速掌握庫存、銷售與補貨時機</p></div>
+                    <span class="app-date">12/27</span>
+                  </div>
+                  <div class="app-stats">
+                    <div class="app-stat"><small>庫存總數量</small><strong>1,284</strong><span>共 18 款・165 個尺碼</span></div>
+                    <div class="app-stat"><small>本月營收</small><strong>NT$86,420</strong><span class="app-stat-up">↑ 12.8%</span></div>
+                  </div>
+                  <div class="app-chart">
+                    <div class="app-chart-head"><b>近 7 日營收</b><span>NT$23,860</span></div>
+                    <div class="app-bars"><i style="--h:42%"></i><i style="--h:66%"></i><i style="--h:38%"></i><i style="--h:78%"></i><i style="--h:54%"></i><i style="--h:90%"></i><i class="is-today" style="--h:72%"></i></div>
+                    <div class="app-days"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+                  </div>
+                  <div class="app-alert">
+                    <span class="app-alert-icon"><svg class="icon" viewBox="0 0 24 24"><use href="#icon-bell"></use></svg></span>
+                    <div><b>低庫存提醒</b><small>12 個尺碼低於安全庫存</small></div>
+                    <span class="app-alert-go">補貨</span>
+                  </div>
+                </div>
+                <div class="app-nav">
+                  <span class="is-active"><svg class="icon" viewBox="0 0 24 24"><use href="#icon-grid"></use></svg>儀表板</span>
+                  <span><svg class="icon" viewBox="0 0 24 24"><use href="#icon-box"></use></svg>商品</span>
+                  <span><svg class="icon" viewBox="0 0 24 24"><use href="#icon-clipboard"></use></svg>盤點</span>
+                  <span><svg class="icon" viewBox="0 0 24 24"><use href="#icon-chart"></use></svg>銷售</span>
+                  <span><svg class="icon" viewBox="0 0 24 24"><use href="#icon-layers"></use></svg>設定</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-chip hero-chip-top" aria-hidden="true">
+          <span class="chip-icon"><svg class="icon icon-fill" viewBox="0 0 24 24"><use href="#icon-windows"></use></svg></span>
+          <span><small>DESKTOP APP</small><strong>Windows 版</strong></span>
+        </div>
+        <div class="hero-chip hero-chip-bottom" aria-hidden="true">
+          <span class="chip-icon chip-icon-green"><svg class="icon" viewBox="0 0 24 24"><use href="#icon-phone"></use></svg></span>
+          <span><small>MOBILE APP</small><strong>Android 版</strong></span>
+        </div>
+
+        <a class="hero-work-link" href="#work" aria-label="查看百業倉儲作品介紹">
+          <span class="hwl-icon"><img src="assets/img/baiye-icon.png" alt="" width="44" height="44"></span>
+          <span class="hwl-text"><small>目前推出</small><strong>百業倉儲</strong></span>
+          <span class="hwl-arrow"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Marquee ===== -->
+  <div class="marquee" aria-label="巨人應用服務領域">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>網站架設</span><i aria-hidden="true">✦</i>
+        <span class="m-outline">WEB DESIGN</span><i aria-hidden="true">✦</i>
+        <span>App 開發</span><i aria-hidden="true">✦</i>
+        <span class="m-outline">APP DEVELOPMENT</span><i aria-hidden="true">✦</i>
+        <span>客製化系統</span><i aria-hidden="true">✦</i>
+        <span class="m-outline">CUSTOM SYSTEM</span><i aria-hidden="true">✦</i>
+        <span>介面設計</span><i aria-hidden="true">✦</i>
+        <span class="m-outline">UI / UX DESIGN</span><i aria-hidden="true">✦</i>
+        <span>上線維運</span><i aria-hidden="true">✦</i>
+        <span class="m-outline">MAINTENANCE</span><i aria-hidden="true">✦</i>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <span>網站架設</span><i>✦</i>
+        <span class="m-outline">WEB DESIGN</span><i>✦</i>
+        <span>App 開發</span><i>✦</i>
+        <span class="m-outline">APP DEVELOPMENT</span><i>✦</i>
+        <span>客製化系統</span><i>✦</i>
+        <span class="m-outline">CUSTOM SYSTEM</span><i>✦</i>
+        <span>介面設計</span><i>✦</i>
+        <span class="m-outline">UI / UX DESIGN</span><i>✦</i>
+        <span>上線維運</span><i>✦</i>
+        <span class="m-outline">MAINTENANCE</span><i>✦</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Services ===== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head-main" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot"></span>SERVICES<span class="eyebrow-slash">/</span>服務項目</p>
+          <h2>從一個念頭，<br class="br-wide">到一套<span class="text-orange">真正上線</span>的產品。</h2>
+        </div>
+        <p class="section-lead" data-reveal style="--delay:.08s">我們不只寫程式，更在意你的生意怎麼運作。先理解問題，再選對工具，做出好看、好用、也好維護的數位產品。</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card" data-reveal>
+          <div class="service-top">
+            <span class="service-icon tone-orange"><svg class="icon" aria-hidden="true"><use href="#icon-browser"></use></svg></span>
+            <span class="service-num">01</span>
+          </div>
+          <h3>網站架設</h3>
+          <p>企業官網、產品 Landing Page、電商、預約與會員系統。從視覺設計到後台管理，打造好看也好用的網站，並兼顧手機體驗與搜尋引擎友善體質。</p>
+          <ul class="tag-list">
+            <li>形象官網</li><li>電商網站</li><li>預約系統</li><li>SEO 體質</li>
+          </ul>
+          <a class="text-link" href="#contact" data-interest="網站架設">聊聊網站架設<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+        </article>
+
+        <article class="service-card" data-reveal style="--delay:.08s">
+          <div class="service-top">
+            <span class="service-icon tone-teal"><svg class="icon" aria-hidden="true"><use href="#icon-devices"></use></svg></span>
+            <span class="service-num">02</span>
+          </div>
+          <h3>App 開發</h3>
+          <p>Android、Windows 桌面與跨平台應用。擅長離線優先、本機資料、條碼掃描、內購金流與裝置整合，讓 App 在真實環境裡穩定好用。</p>
+          <ul class="tag-list">
+            <li>Android</li><li>Windows</li><li>離線應用</li><li>內購金流</li>
+          </ul>
+          <a class="text-link" href="#contact" data-interest="App 開發">聊聊 App 開發<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+        </article>
+
+        <article class="service-card" data-reveal style="--delay:.06s">
+          <div class="service-top">
+            <span class="service-icon tone-gold"><svg class="icon" aria-hidden="true"><use href="#icon-system"></use></svg></span>
+            <span class="service-num">03</span>
+          </div>
+          <h3>客製化系統</h3>
+          <p>把散落的 Excel、紙本與訊息，整理成一套順手的內部系統：庫存、銷售、盤點、報表與自動化流程，讓重複的工作交給程式。</p>
+          <ul class="tag-list">
+            <li>庫存銷售</li><li>盤點系統</li><li>報表匯出</li><li>內部工具</li>
+          </ul>
+          <a class="text-link" href="#contact" data-interest="客製化系統">聊聊客製化系統<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+        </article>
+
+        <article class="service-card" data-reveal style="--delay:.14s">
+          <div class="service-top">
+            <span class="service-icon tone-ink"><svg class="icon" aria-hidden="true"><use href="#icon-layers"></use></svg></span>
+            <span class="service-num">04</span>
+          </div>
+          <h3>設計與維運</h3>
+          <p>介面設計、效能調校、商店上架、資料備份與版本更新。產品上線不是終點，我們陪你把它養成一個可以長久使用的工具。</p>
+          <ul class="tag-list">
+            <li>UI / UX</li><li>上架協助</li><li>效能優化</li><li>長期維護</li>
+          </ul>
+          <a class="text-link" href="#contact" data-interest="設計與維運">聊聊設計與維運<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Work / Product ===== -->
+  <section class="section work" id="work">
+    <div class="work-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="work-head">
+        <div class="work-head-main" data-reveal>
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span>PRODUCT<span class="eyebrow-slash">/</span>產品作品</p>
+          <div class="work-title-row">
+            <h2>百業倉儲</h2>
+            <span class="version-chip"><i></i>Android v1.2.1 推出中</span>
+          </div>
+          <p class="work-en">BAIYE WAREHOUSE<span>庫存 × 銷售 × 盤點</span></p>
+        </div>
+        <div class="work-intro" data-reveal style="--delay:.08s">
+          <div class="work-intro-top">
+            <img src="assets/img/baiye-icon.png" alt="百業倉儲 App 圖示" width="64" height="64">
+            <p>為實體門市打造的<strong>離線庫存與銷售管理工具</strong>。從商品建檔、顏色尺碼庫存、銷售結帳、盤點到低庫存通知，Windows 與 Android 雙平台一次到位。</p>
+          </div>
+          <div class="platform-row">
+            <span><svg class="icon icon-fill" aria-hidden="true"><use href="#icon-windows"></use></svg>Windows 10 / 11</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>Android 7.0+</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#icon-offline"></use></svg>離線可用</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#icon-database"></use></svg>資料留存本機</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="platform-tabs" role="tablist" aria-label="百業倉儲平台版本" data-reveal>
+        <button class="platform-tab is-active" id="tab-windows" type="button" role="tab" aria-selected="true" aria-controls="panel-windows" tabindex="0">
+          <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-windows"></use></svg>
+          <span><small>DESKTOP APP</small>Windows 版</span>
+        </button>
+        <button class="platform-tab" id="tab-android" type="button" role="tab" aria-selected="false" aria-controls="panel-android" tabindex="-1">
+          <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+          <span><small>MOBILE APP</small>Android 版</span>
+        </button>
+      </div>
+
+      <!-- Windows panel -->
+      <div class="platform-panel is-active" id="panel-windows" role="tabpanel" aria-labelledby="tab-windows" tabindex="0">
+        <div class="win-showcase">
+          <div class="screen-frame" data-reveal>
+            <div class="screen-chrome">
+              <span class="screen-dots"><i></i><i></i><i></i></span>
+              <span class="screen-address"><strong>百業倉儲</strong><em>/</em><b id="galleryTitle">儀表板</b></span>
+              <button class="screen-expand" id="lightboxOpen" type="button" aria-label="放大檢視目前畫面"><svg class="icon" aria-hidden="true"><use href="#icon-expand"></use></svg></button>
+            </div>
+            <button class="screen-image" id="galleryMainBtn" type="button" aria-label="放大檢視百業倉儲畫面">
+              <img id="galleryMainImg" src="assets/img/work/dashboard.webp" alt="百業倉儲 Windows 版儀表板，顯示庫存總數量、本月營收與營收趨勢圖表" width="1200" height="803">
+            </button>
+          </div>
+
+          <div class="gallery-info" data-reveal style="--delay:.08s">
+            <div class="gallery-caption" aria-live="polite">
+              <span class="gallery-count" id="galleryCount">01 / 06</span>
+              <h3 id="galleryHeading">儀表板</h3>
+              <p id="galleryDesc">庫存總值、本月營收、低庫存警示與營收趨勢，一頁看懂店內大小事。</p>
+            </div>
+            <div class="gallery-controls">
+              <button class="circle-btn" id="galleryPrev" type="button" aria-label="上一個畫面"><svg class="icon" aria-hidden="true"><use href="#icon-chevron-left"></use></svg></button>
+              <button class="circle-btn" id="galleryNext" type="button" aria-label="下一個畫面"><svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"></use></svg></button>
+            </div>
+          </div>
+
+          <div class="gallery-thumbs" role="group" aria-label="選擇百業倉儲畫面" data-reveal>
+            <button class="thumb is-active" type="button" data-slide="0" aria-current="true"
+              data-full="assets/img/work/dashboard.webp" data-title="儀表板"
+              data-desc="庫存總值、本月營收、低庫存警示與營收趨勢，一頁看懂店內大小事。"
+              data-alt="百業倉儲 Windows 版儀表板，顯示庫存總數量、本月營收與營收趨勢圖表">
+              <img src="assets/img/work/dashboard.webp" alt="" loading="lazy" width="1200" height="803"><span>儀表板</span>
+            </button>
+            <button class="thumb" type="button" data-slide="1"
+              data-full="assets/img/work/products.webp" data-title="商品管理"
+              data-desc="用顏色 × 尺碼矩陣管理每一款商品的庫存、售價、成本與條碼，低庫存狀態一眼可辨。"
+              data-alt="百業倉儲商品管理頁，以卡片呈現各商品售價與庫存狀態">
+              <img src="assets/img/work/products.webp" alt="" loading="lazy" width="1200" height="803"><span>商品管理</span>
+            </button>
+            <button class="thumb" type="button" data-slide="2"
+              data-full="assets/img/work/sale-variant.webp" data-title="銷售結帳"
+              data-desc="先選商品，再點顏色與尺碼；庫存自動扣、毛利同步計算，結帳不必再翻紙本。"
+              data-alt="百業倉儲新增銷售視窗，顯示顏色與尺碼庫存按鈕">
+              <img src="assets/img/work/sale-variant.webp" alt="" loading="lazy" width="1200" height="1052"><span>銷售結帳</span>
+            </button>
+            <button class="thumb" type="button" data-slide="3"
+              data-full="assets/img/work/stocktake.webp" data-title="盤點作業"
+              data-desc="依顏色與尺碼逐項輸入實際數量，系統即時比對差異，完成後自動更新庫存。"
+              data-alt="百業倉儲盤點作業頁面，可建立盤點並查看盤點紀錄">
+              <img src="assets/img/work/stocktake.webp" alt="" loading="lazy" width="1200" height="803"><span>盤點作業</span>
+            </button>
+            <button class="thumb" type="button" data-slide="4"
+              data-full="assets/img/work/sales.webp" data-title="銷售紀錄"
+              data-desc="每筆交易、熱銷排行與營收趨勢完整保留，想回頭查帳或分析都輕鬆。"
+              data-alt="百業倉儲銷售紀錄頁面，列出交易明細、熱銷商品與營收趨勢">
+              <img src="assets/img/work/sales.webp" alt="" loading="lazy" width="1200" height="803"><span>銷售紀錄</span>
+            </button>
+            <button class="thumb" type="button" data-slide="5"
+              data-full="assets/img/work/settings.webp" data-title="設定與備份"
+              data-desc="商店資訊、低庫存通知、ZIP 備份與 CSV 匯出，資料掌握在自己手上。"
+              data-alt="百業倉儲設定頁面，包含商店資訊、通知設定、資料備份與匯出功能">
+              <img src="assets/img/work/settings.webp" alt="" loading="lazy" width="1200" height="803"><span>設定與備份</span>
+            </button>
+          </div>
+          <p class="gallery-note">Windows 版介面實拍・點擊大圖可放大檢視</p>
+        </div>
+      </div>
+
+      <!-- Android panel -->
+      <div class="platform-panel" id="panel-android" role="tabpanel" aria-labelledby="tab-android" tabindex="0" hidden>
+        <div class="android-showcase">
+          <div class="android-device" data-reveal>
+            <div class="android-rings" aria-hidden="true"></div>
+            <div class="phone phone--product">
+              <div class="phone-frame">
+                <span class="phone-notch"></span>
+                <div class="phone-screen">
+                  <div class="app-screen">
+                    <div class="app-status"><span>9:41</span><span class="app-status-icons"><i></i><i></i><i></i></span></div>
+                    <div class="app-top">
+                      <div class="app-brand"><img src="assets/img/baiye-icon.png" alt=""><span><b>百業倉儲</b><small>BAIYE WAREHOUSE</small></span></div>
+                      <div class="app-bell"><svg class="icon" viewBox="0 0 24 24"><use href="#icon-bell"></use></svg><i>12</i></div>
+                    </div>
+                    <div class="app-body">
+                      <div class="app-heading">
+                        <div><h3>儀表板</h3><p>快速掌握庫存、銷售與補貨時機</p></div>
+                        <span class="app-date">12/27</span>
+                      </div>
+                      <div class="app-stats">
+                        <div class="app-stat"><small>庫存總數量</small><strong>1,284</strong><span>共 18 款・165 尺碼</span></div>
+                        <div class="app-stat"><small>本月營收</small><strong>NT$86,420</strong><span class="app-stat-up">↑ 12.8%</span></div>
+                        <div class="app-stat"><small>本月售出</small><strong>57 件</strong><span>共 23 筆訂單</span></div>
+                        <div class="app-stat"><small>低庫存警示</small><strong class="is-alert">12</strong><span class="app-stat-alert">需補貨</span></div>
+                      </div>
+                      <div class="app-chart">
+                        <div class="app-chart-head"><b>近 7 日營收</b><span>NT$23,860</span></div>
+                        <div class="app-bars"><i style="--h:42%"></i><i style="--h:66%"></i><i style="--h:38%"></i><i style="--h:78%"></i><i style="--h:54%"></i><i style="--h:90%"></i><i class="is-today" style="--h:72%"></i></div>
+                        <div class="app-days"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+                      </div>
+                      <div class="app-list">
+                        <div class="app-list-head"><b>低庫存提醒</b><span>查看全部</span></div>
+                        <div class="app-row"><span class="app-thumb thumb-a">越</span><div class="app-row-text"><b>越野跑鞋</b><small>橘色 / 42</small></div><em>剩 2</em></div>
+                        <div class="app-row"><span class="app-thumb thumb-b">芭</span><div class="app-row-text"><b>芭蕾平底鞋</b><small>粉色 / 36</small></div><em>剩 1</em></div>
+                        <div class="app-row"><span class="app-thumb thumb-c">編</span><div class="app-row-text"><b>編織拖鞋</b><small>藍色 / 38</small></div><em>剩 2</em></div>
+                        <div class="app-row"><span class="app-thumb thumb-d">復</span><div class="app-row-text"><b>復古老爹鞋</b><small>白色 / 44</small></div><em>剩 2</em></div>
+                      </div>
+                    </div>
+                    <div class="app-nav">
+                      <span class="is-active"><svg class="icon" viewBox="0 0 24 24"><use href="#icon-grid"></use></svg>儀表板</span>
+                      <span><svg class="icon" viewBox="0 0 24 24"><use href="#icon-box"></use></svg>商品</span>
+                      <span><svg class="icon" viewBox="0 0 24 24"><use href="#icon-clipboard"></use></svg>盤點</span>
+                      <span><svg class="icon" viewBox="0 0 24 24"><use href="#icon-chart"></use></svg>銷售</span>
+                      <span><svg class="icon" viewBox="0 0 24 24"><use href="#icon-layers"></use></svg>設定</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span class="android-note">Android 介面示意・實際畫面以 App 為準</span>
+          </div>
+
+          <div class="android-copy" data-reveal style="--delay:.08s">
+            <span class="mini-label">ANDROID APP</span>
+            <h3>手機，就是你的<br>行動櫃檯。</h3>
+            <p>把庫存、銷售與盤點帶著走。走到貨架前就能查貨、掃碼、開單，沒有網路也能照常做生意；回到店裡再備份，資料不流失。</p>
+            <ul class="check-list">
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span><span><strong>相機掃碼</strong>：找貨、建檔、結帳更快。</span></li>
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span><span><strong>離線銷售與盤點</strong>：走到哪、用到哪。</span></li>
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span><span><strong>低庫存即時通知</strong>：補貨不再憑印象。</span></li>
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span><span><strong>JSON 備份與還原</strong>：換機、備份都安心。</span></li>
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span><span><strong>免費版</strong>最多 10 款商品；<strong>專業版</strong>解鎖無限商品、商品照片與 CSV 匯出。</span></li>
+            </ul>
+            <div class="android-cta">
+              <a class="btn btn-orange" href="assets/downloads/baiye-warehouse-v1.2.1.apk" download="百業倉儲-v1.2.1.apk"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>下載 Android APK</a>
+              <a class="btn btn-ghost-light" href="#contact" data-interest="百業倉儲" data-message="我想預約《百業倉儲》Windows 版示範，請與我聯繫。">預約 Windows 版示範<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            </div>
+            <p class="android-meta">v1.2.1 ・ Android 7.0 以上 ・ APK 約 4 MB<br>直接安裝 APK 時，需允許「安裝未知來源應用程式」。<br><span>《百業倉儲》亦提供 Windows 版，歡迎預約線上示範。</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature grid -->
+      <div class="feature-head" data-reveal>
+        <div>
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span>CORE FEATURES<span class="eyebrow-slash">/</span>核心功能</p>
+          <h3>把門市日常，整理進一個系統。</h3>
+        </div>
+        <p>不管是幾百雙鞋，還是上千個尺碼，百業倉儲讓每一筆庫存、每一次交易都清清楚楚。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card" data-reveal>
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg></span>
+          <h4>顏色 × 尺碼矩陣</h4>
+          <p>每個顏色、每個尺碼各自記錄庫存與安全水位，不再靠印象補貨。</p>
+        </article>
+        <article class="feature-card" data-reveal style="--delay:.06s">
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-chart"></use></svg></span>
+          <h4>銷售結帳</h4>
+          <p>選色選碼、自動扣庫存、同步記錄毛利，今日營收一眼看到。</p>
+        </article>
+        <article class="feature-card" data-reveal style="--delay:.12s">
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-clipboard"></use></svg></span>
+          <h4>盤點作業</h4>
+          <p>逐項輸入實際數量、即時比對差異，完成後自動更新庫存。</p>
+        </article>
+        <article class="feature-card" data-reveal>
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-bell"></use></svg></span>
+          <h4>低庫存通知</h4>
+          <p>低於安全庫存自動提醒，補貨清單一鍵匯出，不必等到缺貨才發現。</p>
+        </article>
+        <article class="feature-card" data-reveal style="--delay:.06s">
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-scan"></use></svg></span>
+          <h4>條碼掃描</h4>
+          <p>Windows 版支援 USB／藍牙掃描器，Android 版用相機掃碼，找貨建檔更俐落。</p>
+        </article>
+        <article class="feature-card" data-reveal style="--delay:.12s">
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-database"></use></svg></span>
+          <h4>備份與匯出</h4>
+          <p>資料存在本機；JSON／ZIP 備份、CSV 報表匯出，資料自己掌握。</p>
+        </article>
+      </div>
+
+      <div class="roadmap" data-reveal>
+        <div class="roadmap-left">
+          <span class="roadmap-pill">NEXT UP</span>
+          <p><strong>更多 App 與網站作品，正在陸續醞釀。</strong><span>下一個加入作品集的名字，可能就是你的品牌。</span></p>
+        </div>
+        <a class="text-link text-link-light" href="#contact" data-interest="其他">想讓點子成為下一個？<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Process ===== -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head-main" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot"></span>PROCESS<span class="eyebrow-slash">/</span>合作流程</p>
+          <h2>把複雜的事，<br>拆成<span class="text-orange">清楚的四步</span>。</h2>
+        </div>
+        <p class="section-lead" data-reveal style="--delay:.08s">不用先準備完美的規格書。告訴我們你想解決什麼問題，我們會陪你把模糊的想法，變成可以執行的計畫。</p>
+      </div>
+
+      <ol class="process-list">
+        <li class="process-step" data-reveal>
+          <div class="step-head"><span class="step-num">01</span><span class="step-tag">DISCOVER</span></div>
+          <h3>需求聊聊</h3>
+          <p>從你的生意與日常流程聊起，釐清目標、使用者、限制與優先順序，一起把真正的問題找出來。</p>
+          <span class="step-output"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>產出：需求共識</span>
+        </li>
+        <li class="process-step" data-reveal style="--delay:.08s">
+          <div class="step-head"><span class="step-num">02</span><span class="step-tag">PLAN</span></div>
+          <h3>規劃原型</h3>
+          <p>整理功能範圍、系統架構與操作流程；需要時先做介面雛形給你看，動工前就看得到方向。</p>
+          <span class="step-output"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>產出：流程與原型</span>
+        </li>
+        <li class="process-step" data-reveal style="--delay:.16s">
+          <div class="step-head"><span class="step-num">03</span><span class="step-tag">BUILD</span></div>
+          <h3>開發測試</h3>
+          <p>以短迭代方式推進，階段性展示成果，並在實機與真實情境中測試、修正，不讓問題留到上線後。</p>
+          <span class="step-output"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>產出：可操作版本</span>
+        </li>
+        <li class="process-step" data-reveal style="--delay:.24s">
+          <div class="step-head"><span class="step-num">04</span><span class="step-tag">LAUNCH</span></div>
+          <h3>上線維運</h3>
+          <p>部署上線、商店送審、資料備份與操作教學；後續調整與新功能，也有專人接應。</p>
+          <span class="step-output"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>產出：穩定上線</span>
+        </li>
+      </ol>
+
+      <div class="process-note" data-reveal>
+        <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-spark"></use></svg>
+        <p><strong>合作方式很彈性：</strong>一次做完、分階段擴充，或成為你的長期技術夥伴，都可以談。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section about" id="about">
+    <div class="about-watermark" aria-hidden="true">GIANT</div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot"></span>ABOUT<span class="eyebrow-slash">/</span>關於巨人應用</p>
+          <h2>把困難的事扛起來，<br>把複雜的事<span class="text-orange">做簡單</span>。</h2>
+          <p class="about-lead">巨人應用是一個專注網站與 App 開發的團隊。我們喜歡解決真實的問題，也相信務實的工程，比華麗的名詞更能讓一個產品走得長遠。</p>
+          <p>從《百業倉儲》開始，我們把自己的產品放進真實門市裡磨練；那些關於庫存、流程與使用者習慣的體會，也成為每個客戶專案的養分。</p>
+          <a class="btn btn-dark" href="#contact">和我們聊聊<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+        </div>
+
+        <aside class="about-quote" data-reveal style="--delay:.1s">
+          <div class="quote-top">
+            <img src="assets/img/baiye-icon.png" alt="百業倉儲 App 圖示" width="60" height="60">
+            <span>FROM OUR OWN PRODUCT<strong>從自己的產品開始</strong></span>
+          </div>
+          <blockquote>「把自己的產品做好，才有底氣把別人的產品做好。」</blockquote>
+          <div class="quote-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="quote-foot"><span>百業倉儲</span>Windows / Android</p>
+        </aside>
+      </div>
+
+      <div class="value-grid">
+        <article class="value-card" data-reveal>
+          <span class="value-num">V.01</span>
+          <h3>務實優先</h3>
+          <p>不為用不到的技術而做，選擇真正適合你、也養得起的架構與工具；能解決問題的，才是好技術。</p>
+        </article>
+        <article class="value-card" data-reveal style="--delay:.08s">
+          <span class="value-num">V.02</span>
+          <h3>透明協作</h3>
+          <p>進度、風險與取捨都說清楚，讓你隨時知道專案走到哪裡、下一步要做什麼，不放馬後炮。</p>
+        </article>
+        <article class="value-card" data-reveal style="--delay:.16s">
+          <span class="value-num">V.03</span>
+          <h3>產品思維</h3>
+          <p>不只交差，更在意上線後好不好用、好不好維護、能不能跟著你的生意一起長大。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq" id="faq">
+    <div class="container faq-grid">
+      <div class="faq-intro" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>FAQ<span class="eyebrow-slash">/</span>常見問題</p>
+        <h2>開始之前，<br>你可能想問。</h2>
+        <p>沒找到想問的答案嗎？<a href="#contact">直接問我們</a>，不用客氣。</p>
+      </div>
+
+      <div class="faq-list" data-reveal style="--delay:.08s">
+        <details class="faq-item" open>
+          <summary>我只有粗略的想法，還沒有完整規格，可以合作嗎？<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>當然可以。多數專案都是從「一個痛點」開始的。我們會透過訪談幫你整理需求，再一起決定第一階段該做什麼、哪些可以放到下一階段，不需要等你寫出完整規格書才開始。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>網站和 App 可以一起規劃嗎？<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>可以。先做網站還是先做 App，取決於你的使用者習慣與預算。我們會協助你排出優先順序，也能讓兩邊共用同一套資料與後台，避免之後還要重新串接。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>百業倉儲可以改成適合我的行業，或加入新功能嗎？<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>可以討論。百業倉儲目前的架構以零售與鞋業的庫存、銷售、盤點流程為主；客製化會先評估範圍、時程與後續維護方式，再提供對你最合適的建議。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>大概需要多少預算與時間？<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>依功能範圍、平台數量與整合需求而定。聊過需求後，我們會提供清楚的範圍、報價與時程，不會先開一個模糊的價格，也不會在過程中突然追加。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>專案完成後，還能請你們修改或維護嗎？<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>可以。我們提供上線後的調整、除錯、版本更新與延伸開發；合作方式可依需求採單次專案、按月維護或長期技術夥伴，一開始就會把維護方式說明白。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section contact" id="contact">
+    <div class="contact-pattern" aria-hidden="true"></div>
+    <div class="container contact-grid">
+      <div class="contact-copy" data-reveal>
+        <p class="eyebrow eyebrow-ink"><span class="eyebrow-dot"></span>LET'S TALK<span class="eyebrow-slash">/</span>聯絡我們</p>
+        <h2>有想法？<br>聊聊就對了。</h2>
+        <p class="contact-lead">不管是已經很清楚的專案，還是還在腦袋裡的一個念頭，都歡迎寫下需求。我們會盡快回覆，一起找出下一步。</p>
+
+        <div class="contact-direct">
+          <span class="contact-direct-label">直接來信</span>
+          <div class="email-row">
+            <a class="email-link js-email" data-email-link data-email-text href="mailto:hello@giantapps.tw">hello@giantapps.tw</a>
+            <button class="copy-btn" type="button" data-copy-email aria-label="複製 Email 地址"><svg class="icon" aria-hidden="true"><use href="#icon-copy"></use></svg><span>複製</span></button>
+          </div>
+        </div>
+
+        <ul class="contact-points">
+          <li><span><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span>收到需求後，會盡快與你聯繫討論</li>
+          <li><span><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span>提供需求訪談、範圍建議與清楚報價</li>
+          <li><span><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span>服務範圍：台灣・遠端合作</li>
+        </ul>
+
+        <div class="contact-badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="badgeCircle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+            <text><textPath href="#badgeCircle" startOffset="0">GIANT APPS ✦ LET'S BUILD SOMETHING GOOD ✦ </textPath></text>
+            <path d="M60 44c1.5 9.8 6.7 15 16.5 16.5C66.7 62 61.5 67.2 60 77c-1.5-9.8-6.7-15-16.5-16.5C53.3 59 58.5 53.8 60 44Z" fill="currentColor"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="contact-card" id="contactCard" data-reveal style="--delay:.1s">
+        <form id="contactForm" novalidate>
+          <div class="form-head">
+            <h3>告訴我們你的想法</h3>
+            <p>填完後會開啟你的郵件程式，把需求內容寄給我們。</p>
+          </div>
+
+          <div class="form-row two">
+            <div class="field">
+              <label for="name">怎麼稱呼你 <span class="req">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="例如：王小姐" required>
+            </div>
+            <div class="field">
+              <label for="contactInfo">Email 或聯絡方式 <span class="req">*</span></label>
+              <input id="contactInfo" name="contactInfo" type="text" placeholder="Email / LINE ID" required>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>我想聊的主題 <small>可複選</small></legend>
+            <div class="chip-options">
+              <label class="chip"><input type="checkbox" name="topic" value="網站架設"><span>網站架設</span></label>
+              <label class="chip"><input type="checkbox" name="topic" value="App 開發"><span>App 開發</span></label>
+              <label class="chip"><input type="checkbox" name="topic" value="客製化系統"><span>客製化系統</span></label>
+              <label class="chip"><input type="checkbox" name="topic" value="百業倉儲"><span>百業倉儲</span></label>
+              <label class="chip"><input type="checkbox" name="topic" value="設計與維運"><span>設計與維運</span></label>
+              <label class="chip"><input type="checkbox" name="topic" value="其他"><span>其他</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="message">需求說明 <span class="req">*</span></label>
+            <textarea id="message" name="message" rows="4" placeholder="想解決什麼問題？目前怎麼運作？希望做到什麼程度？" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="budget">預算範圍 <small>選填</small></label>
+            <select id="budget" name="budget">
+              <option value="">尚未確定</option>
+              <option value="5 萬元內">5 萬元內</option>
+              <option value="5–15 萬元">5–15 萬元</option>
+              <option value="15–50 萬元">15–50 萬元</option>
+              <option value="50 萬元以上">50 萬元以上</option>
+            </select>
+          </div>
+
+          <button class="btn btn-submit" id="submitBtn" type="submit"><span>送出需求單</span><svg class="icon" aria-hidden="true"><use href="#icon-send"></use></svg></button>
+
+          <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden>
+            <p id="formStatusText"></p>
+            <button class="status-copy" id="copyBriefBtn" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-copy"></use></svg><span>複製需求內容</span></button>
+          </div>
+          <textarea class="brief-field" id="briefField" readonly tabindex="-1" aria-hidden="true"></textarea>
+
+          <p class="form-note">送出後會開啟你的郵件程式；如果沒有反應，請直接來信 <a class="js-email" data-email-link data-email-text href="mailto:hello@giantapps.tw">hello@giantapps.tw</a>，或複製需求內容後寄出。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand brand--light" href="#top" aria-label="巨人應用 GIANT APPS 首頁">
+          <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="46" height="46">
+          <span class="brand-text"><strong>巨人應用</strong><small>GIANT APPS</small></span>
+        </a>
+        <p>用務實的開發，打造真正好用的網站、App 與系統。</p>
+        <span class="footer-tag">網站架設・App 開發・客製化系統</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>探索</h4>
+        <a href="#services">服務項目</a>
+        <a href="#work">產品作品</a>
+        <a href="#process">合作流程</a>
+        <a href="#about">關於我們</a>
+        <a href="#faq">常見問題</a>
+      </div>
+      <div class="footer-col">
+        <h4>服務</h4>
+        <a href="#services">網站架設</a>
+        <a href="#services">App 開發</a>
+        <a href="#services">客製化系統</a>
+        <a href="#services">設計與維運</a>
+        <a href="#work">百業倉儲</a>
+      </div>
+      <div class="footer-col">
+        <h4>聯絡</h4>
+        <a class="js-email" data-email-link data-email-text href="mailto:hello@giantapps.tw">hello@giantapps.tw</a>
+        <span>台灣・遠端合作</span>
+        <span>收到需求後盡快回覆</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> 巨人應用 GIANT APPS. All rights reserved.</p>
+      <p class="footer-bottom-note">把好點子，做成真正好用的產品。</p>
+      <a class="footer-top-link" href="#top">回到頁首<svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></a>
+    </div>
+  </div>
+  <div class="footer-word" aria-hidden="true">GIANT APPS</div>
+</footer>
+
+<!-- ===== Floating UI ===== -->
+<a class="to-top" id="toTop" href="#top" aria-label="回到頁首"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ===== Lightbox ===== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="百業倉儲畫面預覽" hidden>
+  <button class="lightbox-backdrop" type="button" data-lightbox-close tabindex="-1" aria-label="關閉預覽"></button>
+  <div class="lightbox-dialog" role="document">
+    <div class="lightbox-bar">
+      <div><span class="lightbox-count" id="lightboxCount">01 / 06</span><strong id="lightboxTitle">儀表板</strong></div>
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="關閉預覽"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button>
+    </div>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="上一個畫面"><svg class="icon" aria-hidden="true"><use href="#icon-chevron-left"></use></svg></button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="assets/img/work/dashboard.webp" alt="">
+      <figcaption id="lightboxDesc"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="下一個畫面"><svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"></use></svg></button>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

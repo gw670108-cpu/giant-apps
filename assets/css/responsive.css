@@ -1,0 +1,551 @@
+/* ==========================================================================
+   巨人應用 GIANT APPS — responsive.css
+   中斷點、行動裝置調整、減少動態效果
+   ========================================================================== */
+
+@media (max-width: 980px) {
+  .section-head {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .section-lead {
+    max-width: 640px;
+    justify-self: start;
+  }
+
+  .work-head {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    margin-bottom: 32px;
+  }
+
+  .feature-head {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 64px;
+    padding-top: 48px;
+  }
+
+  .feature-head > p {
+    max-width: 560px;
+    justify-self: start;
+  }
+
+  .process-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 34px 22px;
+  }
+
+  .process-list::before {
+    display: none;
+  }
+
+  .process-step {
+    padding-right: 0;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .about-quote {
+    max-width: 640px;
+  }
+
+  .faq-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .faq-intro {
+    position: static;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .contact-copy {
+    padding-top: 0;
+  }
+
+  .contact-lead {
+    max-width: 560px;
+  }
+
+  .android-showcase {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 36px 26px 40px;
+  }
+
+  .android-device {
+    padding-top: 0;
+  }
+
+  .android-copy > p {
+    max-width: 620px;
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px 28px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 860px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 0;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .value-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .value-card {
+    padding: 24px 26px;
+  }
+}
+
+@media (max-width: 760px) {
+  .platform-tabs {
+    display: flex;
+    width: 100%;
+    margin-bottom: 18px;
+  }
+
+  .platform-tab {
+    flex: 1;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 8px;
+  }
+
+  .platform-tab span {
+    font-size: 0.92rem;
+  }
+
+  .platform-tab .icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .win-showcase {
+    border-radius: 22px;
+  }
+
+  .screen-chrome {
+    height: 40px;
+    gap: 8px;
+    padding: 0 11px;
+  }
+
+  .screen-address {
+    padding: 4px 12px;
+    font-size: 0.67rem;
+  }
+
+  .gallery-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 6px 8px;
+  }
+
+  .gallery-caption h3 {
+    font-size: 1.22rem;
+  }
+
+  .gallery-caption p {
+    font-size: 0.9rem;
+  }
+
+  .gallery-thumbs {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 8px 6px 12px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+  }
+
+  .thumb {
+    flex: 0 0 132px;
+    scroll-snap-align: start;
+  }
+
+  .gallery-note {
+    margin-left: 6px;
+  }
+
+  .roadmap {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+  }
+
+  .lightbox {
+    padding: 12px;
+  }
+
+  .lightbox-nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lightbox-prev { left: 8px; }
+  .lightbox-next { right: 8px; }
+
+  .lightbox-figure img {
+    max-height: calc(100vh - 190px);
+    max-height: calc(100dvh - 190px);
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 24px;
+  }
+
+  .footer-col:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .footer-bottom-note {
+    display: none;
+  }
+
+  .to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 620px) {
+  .process-list {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .process-step {
+    padding: 0 0 22px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .process-step:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .step-head {
+    margin-bottom: 14px;
+  }
+
+  .step-num {
+    width: 50px;
+    height: 50px;
+    font-size: 0.92rem;
+    box-shadow: 0 0 0 6px var(--paper);
+  }
+
+  .process-step h3 {
+    font-size: 1.32rem;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    padding: 24px 22px;
+  }
+
+  .process-note {
+    align-items: flex-start;
+    padding: 16px 18px;
+  }
+
+  .about-watermark {
+    font-size: 10rem;
+    bottom: -2%;
+  }
+
+  .about-quote {
+    border-radius: 24px;
+  }
+
+  .quote-foot {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .android-showcase {
+    gap: 28px;
+    padding: 28px 18px 32px;
+    border-radius: 22px;
+  }
+
+  .phone--product {
+    width: min(292px, 82vw);
+  }
+
+  .android-note {
+    margin-top: 20px;
+  }
+
+  .android-copy h3 {
+    font-size: 2rem;
+  }
+
+  .android-copy h3 br {
+    display: none;
+  }
+
+  .android-cta {
+    flex-direction: column;
+  }
+
+  .android-cta .btn {
+    width: 100%;
+    padding: 0 16px;
+    font-size: 0.95rem;
+  }
+
+  .faq-item summary {
+    gap: 12px;
+    padding: 20px 2px;
+    font-size: 1rem;
+  }
+
+  .faq-answer {
+    padding: 0 0 22px 2px;
+  }
+
+  .faq-answer p {
+    font-size: 0.93rem;
+  }
+
+  .contact-card {
+    padding: 22px 18px;
+    border-radius: 22px;
+  }
+
+  .form-row.two {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .form-head h3 {
+    font-size: 1.38rem;
+  }
+
+  .contact-copy h2 {
+    font-size: clamp(2.55rem, 12vw, 3.4rem);
+  }
+
+  .contact-lead {
+    font-size: 1rem;
+    margin-bottom: 28px;
+  }
+
+  .contact-points li {
+    align-items: flex-start;
+    font-size: 0.9rem;
+  }
+
+  .footer-brand p {
+    font-size: 0.9rem;
+  }
+
+  .lightbox-figure figcaption {
+    padding: 10px 12px;
+    font-size: 0.8rem;
+  }
+
+  .lightbox-bar strong {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .br-wide {
+    display: none;
+  }
+
+  .section-head h2 {
+    font-size: clamp(1.95rem, 8.8vw, 2.55rem);
+  }
+
+  .service-card {
+    padding: 26px 22px;
+    border-radius: 24px;
+  }
+
+  .service-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+  }
+
+  .service-icon .icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .service-top {
+    margin-bottom: 22px;
+  }
+
+  .work h2 {
+    font-size: clamp(2.8rem, 14vw, 3.7rem);
+  }
+
+  .work-intro-top {
+    align-items: flex-start;
+    gap: 13px;
+  }
+
+  .work-intro-top img {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+  }
+
+  .work-intro-top p {
+    font-size: 0.93rem;
+    line-height: 1.85;
+  }
+
+  .screen-dots {
+    display: none;
+  }
+
+  .screen-address {
+    margin: 0;
+    flex: 1;
+    padding: 4px 10px;
+  }
+
+  .screen-expand {
+    width: 28px;
+    height: 28px;
+  }
+
+  .platform-tab span {
+    font-size: 0.86rem;
+  }
+
+  .platform-tab small {
+    font-size: 0.52rem;
+  }
+
+  .feature-head h3 {
+    font-size: 1.7rem;
+  }
+
+  .roadmap-left {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .roadmap-left strong {
+    font-size: 1rem;
+  }
+
+  .about-copy h2 {
+    font-size: clamp(1.95rem, 8.8vw, 2.55rem);
+  }
+
+  .about-lead {
+    font-size: 1rem;
+  }
+
+  .about-quote blockquote {
+    font-size: 1.35rem;
+  }
+
+  .footer-top {
+    gap: 26px 18px;
+  }
+
+  .footer-col a,
+  .footer-col span {
+    font-size: 0.86rem;
+  }
+
+  .footer-word {
+    margin-top: 8px;
+    padding: 8px 8px 0;
+  }
+
+  .form-head p {
+    font-size: 0.84rem;
+  }
+
+  .field input[type="text"],
+  .field select {
+    font-size: 16px;
+  }
+
+  .field textarea {
+    font-size: 16px;
+  }
+
+  .email-link {
+    font-size: 1.32rem;
+  }
+
+  .toast {
+    bottom: 18px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .marquee-track {
+    animation: none !important;
+  }
+}
