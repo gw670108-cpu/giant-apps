@@ -33,7 +33,7 @@ giant-apps/
 ├─ index.html                     # 單頁內容：SVG icon sprite、Hero、服務、百業倉儲、流程、關於、FAQ、聯絡、頁尾
 ├─ README.md
 ├─ .nojekyll                      # 告訴 GitHub Pages 不要跑 Jekyll，原樣發佈靜態檔
-├─ robots.txt                     # 允許收錄、阻擋 APK 被當網頁收錄，並指向 sitemap
+├─ robots.txt                     # 備份用（搜尋引擎只讀網域根目錄的 robots.txt，見第 8 節）
 ├─ sitemap.xml                    # 網站地圖（含 8 張圖片的 image sitemap）
 ├─ f7b8e8d631c711053568d84c1297809f.txt   # IndexNow 金鑰檔（公開驗證用，勿隨意刪除）
 └─ assets/
@@ -82,6 +82,9 @@ giant-apps/
   git push
   ```
 
+- **GitHub Pages 根目錄 repo**：`gw670108-cpu/gw670108-cpu.github.io`（公開）只放兩樣東西：
+  - `robots.txt`：搜尋引擎只讀取網域根目錄的 `/robots.txt`，這裡指向本頁的 sitemap 並阻擋 APK 被當網頁收錄。
+  - `index.html`：把 `https://gw670108-cpu.github.io/` 自動轉址到 `https://gw670108-cpu.github.io/giant-apps/`（短網址）。
 - **Netlify**：把 `giant-apps` 資料夾拖進 Netlify Drop，或連結 Git repo（Build command 留空、Publish directory 設為 `giant-apps` 或 `.`）。
 - **Cloudflare Pages**：直接上傳 `giant-apps/` 資料夾，或連結 Git repo（Framework preset：None）。
 - **任何靜態主機**：把 `giant-apps/` 內的檔案上傳到網站根目錄即可（Apache / Nginx / cPanel 皆可）。
@@ -145,7 +148,7 @@ giant-apps/
 - `title`、`description`、`keywords`、`robots`（`index, follow, max-image-preview:large`）、`googlebot`、`canonical`。
 - Open Graph／Twitter Card：`og:url`、`og:image`（1200×630 絕對網址）、`og:image:alt`、`twitter:image:alt`。
 - JSON-LD 結構化資料（`@graph`）：`Organization`（含 logo、email、LINE）、`WebSite`、`WebPage`、`SoftwareApplication`（百業倉儲，含版本、作業系統、功能清單、APK 下載網址）、`FAQPage`（5 題，與頁面文字一致）。
-- `sitemap.xml`（含圖片 sitemap，8 張圖）、`robots.txt`（阻擋 APK 被當成網頁收錄）、`apple-touch-icon.png`。
+- `sitemap.xml`（含圖片 sitemap，8 張圖）、`apple-touch-icon.png`；真正生效的 `robots.txt` 在根目錄 repo `gw670108-cpu.github.io`（指向本頁 sitemap 並阻擋 APK 被當網頁收錄），`giant-apps/robots.txt` 只是備份；`https://gw670108-cpu.github.io/` 會自動轉址到本頁。
 - 全站文字都在 HTML 內（非 JS 產生），只有一個 `h1`，圖片有 `alt`、`width`、`height`。
 
 ### IndexNow（Bing／Yandex／Seznam／Naver 等）
