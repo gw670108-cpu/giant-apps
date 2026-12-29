@@ -1,40 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gw670108-cpu.github.io/giant-apps/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <image:image>
-      <image:loc>https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png</image:loc>
-      <image:title>巨人應用 GIANT APPS｜網站架設・App 開發・百業倉儲</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://gw670108-cpu.github.io/giant-apps/assets/img/baiye-icon.png</image:loc>
-      <image:title>百業倉儲 App 圖示</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://gw670108-cpu.github.io/giant-apps/assets/img/work/dashboard.webp</image:loc>
-      <image:title>百業倉儲 Windows 版儀表板</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://gw670108-cpu.github.io/giant-apps/assets/img/work/products.webp</image:loc>
-      <image:title>百業倉儲 Windows 版商品管理</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://gw670108-cpu.github.io/giant-apps/assets/img/work/sale-variant.webp</image:loc>
-      <image:title>百業倉儲 Windows 版銷售結帳</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://gw670108-cpu.github.io/giant-apps/assets/img/work/stocktake.webp</image:loc>
-      <image:title>百業倉儲 Windows 版盤點作業</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://gw670108-cpu.github.io/giant-apps/assets/img/work/sales.webp</image:loc>
-      <image:title>百業倉儲 Windows 版銷售紀錄</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://gw670108-cpu.github.io/giant-apps/assets/img/work/settings.webp</image:loc>
-      <image:title>百業倉儲 Windows 版設定與備份</image:title>
-    </image:image>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

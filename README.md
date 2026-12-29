@@ -34,7 +34,7 @@ giant-apps/
 ├─ README.md
 ├─ .nojekyll                      # 告訴 GitHub Pages 不要跑 Jekyll，原樣發佈靜態檔
 ├─ robots.txt                     # 備份用（搜尋引擎只讀網域根目錄的 robots.txt，見第 8 節）
-├─ sitemap.xml                    # 網站地圖（含 8 張圖片的 image sitemap）
+├─ sitemap.xml                    # 網站地圖（單頁首頁）
 ├─ f7b8e8d631c711053568d84c1297809f.txt   # IndexNow 金鑰檔（公開驗證用，勿隨意刪除）
 └─ assets/
    ├─ css/
@@ -149,7 +149,7 @@ giant-apps/
 - `title`、`description`、`keywords`、`robots`（`index, follow, max-image-preview:large`）、`googlebot`、`canonical`。
 - Open Graph／Twitter Card：`og:url`、`og:image`（1200×630 絕對網址）、`og:image:alt`、`twitter:image:alt`。
 - JSON-LD 結構化資料（`@graph`）：`Organization`（含 logo、email、LINE）、`WebSite`、`WebPage`、`SoftwareApplication`（百業倉儲，含版本、作業系統、功能清單、APK 下載網址）、`FAQPage`（5 題，與頁面文字一致）。
-- `sitemap.xml`（含圖片 sitemap，8 張圖）、`apple-touch-icon.png`；真正生效的 `robots.txt` 在根目錄 repo `gw670108-cpu.github.io`（指向本頁 sitemap 並阻擋 APK 被當網頁收錄），`giant-apps/robots.txt` 只是備份；`https://gw670108-cpu.github.io/` 會自動轉址到本頁。
+- `sitemap.xml`（首頁網址）、`apple-touch-icon.png`；真正生效的 `robots.txt` 在根目錄 repo `gw670108-cpu.github.io`（指向本頁 sitemap 並阻擋 APK 被當網頁收錄），`giant-apps/robots.txt` 只是備份；`https://gw670108-cpu.github.io/` 會自動轉址到本頁。
 - 全站文字都在 HTML 內（非 JS 產生），只有一個 `h1`，圖片有 `alt`、`width`、`height`。
 
 ### IndexNow（Bing／Yandex／Seznam／Naver 等）
