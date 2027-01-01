@@ -6,6 +6,7 @@
 
 - **線上網址（公開）**：<https://gw670108-cpu.github.io/giant-apps/>
 - **百業倉儲產品專頁**：<https://gw670108-cpu.github.io/giant-apps/baiye/>
+- **關於巨人應用專頁**：<https://gw670108-cpu.github.io/giant-apps/about/>
 - **GitHub 儲存庫**：<https://github.com/gw670108-cpu/giant-apps>
 
 ---
@@ -34,11 +35,13 @@ giant-apps/
 ├─ index.html                     # 首頁：SVG icon sprite、Hero、服務、百業倉儲、流程、關於、FAQ、聯絡、頁尾
 ├─ baiye/
 │  └─ index.html                  # 百業倉儲產品專頁：產品定位、使用情境、核心功能、畫廊、版本比較、下載、FAQ、聯絡
+├─ about/
+│  └─ index.html                  # 關於巨人應用專頁：團隊簡介、服務項目、自有產品、做事原則、FAQ、聯絡
 ├─ README.md
 ├─ .nojekyll                      # 告訴 GitHub Pages 不要跑 Jekyll，原樣發佈靜態檔
 ├─ google3c523a79732f96db.html    # Google Search Console 驗證檔（勿刪）
 ├─ robots.txt                     # 備份用（搜尋引擎只讀網域根目錄的 robots.txt，見第 8 節）
-├─ sitemap.xml                    # 網站地圖（首頁 + /baiye/ 產品專頁）
+├─ sitemap.xml                    # 網站地圖（首頁 + /baiye/ 產品專頁 + /about/ 關於專頁）
 ├─ f7b8e8d631c711053568d84c1297809f.txt   # IndexNow 金鑰檔（公開驗證用，勿隨意刪除）
 └─ assets/
    ├─ css/
@@ -155,12 +158,12 @@ giant-apps/
 ### 已經內建
 - `title`、`description`、`keywords`、`robots`（`index, follow, max-image-preview:large`）、`googlebot`、`canonical`。
 - Open Graph／Twitter Card：`og:url`、`og:image`（1200×630 絕對網址）、`og:image:alt`、`twitter:image:alt`。
-- JSON-LD 結構化資料（`@graph`）：首頁有 `Organization`（含 logo、email、LINE、GitHub `sameAs`）、`WebSite`、`WebPage`、`SoftwareApplication`（百業倉儲，含版本、作業系統、功能清單、Windows 免費版 ZIP 與 Android APK 下載網址）、`FAQPage`（8 題，與頁面文字一致）；`/baiye/` 另有 `BreadcrumbList`、`SoftwareApplication`（含 `offers` 免費版、6 張截圖）、`FAQPage`（8 題）與 `WebPage`。
-- `sitemap.xml`（首頁 + `/baiye/` 兩頁）、`apple-touch-icon.png`；真正生效的 `robots.txt` 在根目錄 repo `gw670108-cpu.github.io`（指向本頁 sitemap 並阻擋 APK 被當網頁收錄），`giant-apps/robots.txt` 只是備份；`https://gw670108-cpu.github.io/` 會自動轉址到本頁。
+- JSON-LD 結構化資料（`@graph`）：首頁有 `Organization`（含 logo、email、LINE、GitHub `sameAs`）、`WebSite`、`WebPage`、`SoftwareApplication`（百業倉儲，含版本、作業系統、功能清單、Windows 免費版 ZIP 與 Android APK 下載網址）、`FAQPage`（8 題，與頁面文字一致）；`/baiye/` 另有 `BreadcrumbList`、`SoftwareApplication`（含 `offers` 免費版、6 張截圖）、`FAQPage`（8 題）與 `WebPage`；`/about/` 有 `AboutPage`、`BreadcrumbList`、`Organization`（含 `areaServed`、`makesOffer`）與 `FAQPage`（4 題）。
+- `sitemap.xml`（首頁 + `/baiye/` + `/about/` 三頁）、`apple-touch-icon.png`；真正生效的 `robots.txt` 在根目錄 repo `gw670108-cpu.github.io`（指向本頁 sitemap 並阻擋 APK 被當網頁收錄），`giant-apps/robots.txt` 只是備份；`https://gw670108-cpu.github.io/` 會自動轉址到本頁。
 - 全站文字都在 HTML 內（非 JS 產生），每頁各只有一個 `h1`，圖片有 `alt`、`width`、`height`；首頁與產品專頁互相以描述性錨文字連結（「查看百業倉儲完整介紹與下載」／「百業倉儲」）。
 
 ### IndexNow（Bing／Yandex／Seznam／Naver 等）
-金鑰檔：`f7b8e8d631c711053568d84c1297809f.txt`（內容就是金鑰；公開是正常設計，**不要刪除**）。兩個 repo 都有這個檔：`giant-apps/` 內的一份供子路徑驗證，根目錄 repo `gw670108-cpu.github.io` 的一份供整個網域驗證。已提交 `https://gw670108-cpu.github.io/giant-apps/`、`https://gw670108-cpu.github.io/giant-apps/baiye/` 與 `https://gw670108-cpu.github.io/`；之後更新內容可再推送一次：
+金鑰檔：`f7b8e8d631c711053568d84c1297809f.txt`（內容就是金鑰；公開是正常設計，**不要刪除**）。兩個 repo 都有這個檔：`giant-apps/` 內的一份供子路徑驗證，根目錄 repo `gw670108-cpu.github.io` 的一份供整個網域驗證。已提交 `https://gw670108-cpu.github.io/giant-apps/`、`https://gw670108-cpu.github.io/giant-apps/baiye/`、`https://gw670108-cpu.github.io/giant-apps/about/` 與 `https://gw670108-cpu.github.io/`；之後更新內容可再推送一次：
 
 ```powershell
 $body = @{
@@ -170,6 +173,7 @@ $body = @{
   urlList = @(
     "https://gw670108-cpu.github.io/giant-apps/",
     "https://gw670108-cpu.github.io/giant-apps/baiye/",
+    "https://gw670108-cpu.github.io/giant-apps/about/",
     "https://gw670108-cpu.github.io/"
   )
 } | ConvertTo-Json

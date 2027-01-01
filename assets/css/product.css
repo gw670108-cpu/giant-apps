@@ -253,7 +253,8 @@
 .fit-list li {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 0 10px;
   font-size: 0.94rem;
   line-height: 1.7;
   color: #33404a;
