@@ -665,7 +665,12 @@
   font-weight: 900;
   line-height: 1.35;
   letter-spacing: -0.01em;
+  text-wrap: balance;
   color: var(--paper);
+}
+
+.win-cta h3 span {
+  white-space: nowrap;
 }
 
 .win-cta-copy p {
