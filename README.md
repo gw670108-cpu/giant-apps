@@ -73,7 +73,7 @@ giant-apps/
 1. **網域**：目前線上網址是 GitHub Pages 的 `https://gw670108-cpu.github.io/giant-apps/`，已寫入 `index.html` 的 `canonical`、`og:url`、`og:image`、`twitter:image` 與 JSON-LD `url`。日後改用自訂網域（例如 `giantapps.tw`）時，請把 `index.html` 內這 5 處網址一起換掉，並在 repo 的 Settings → Pages 設定 Custom domain。
 2. **社群分享網址已是完整網址**：`og:image`、`twitter:image` 已指向 `https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png`（1200×630）。若改了網域，記得同步更新。
 3. **補上隱私權政策／服務條款頁面**：目前沒有隱私權頁面；若要把 Android App 上架 Google Play，或網站會投放廣告、收集分析數據，請先補上。
-4. **Windows 版下載**：已放上 `assets/downloads/baiye-warehouse-windows-free-v1.2.1.zip`，產品區標題簡介、Windows 分頁與 Android 分頁皆提供直接下載按鈕；Windows 免費版為獨立資料夾、獨立 exe，內建 10 款商品上限與首次啟動示範資料。更新版本時替換 ZIP、HTML 內的版本文字、`a[download]` 與 JSON-LD。
+4. **Windows／Android 免費版下載**：已放上 `assets/downloads/baiye-warehouse-windows-free-v1.2.1.zip` 與 `assets/downloads/baiye-warehouse-v1.2.1.apk`，產品區標題簡介、Windows 分頁、Android 分頁與 `/baiye/` 產品專頁皆提供直接下載按鈕；Windows 免費版為獨立資料夾、獨立 exe，內建 10 款商品上限與首次啟動示範資料。更新版本時替換下載檔、HTML 內的版本文字、`a[download]` 與 JSON-LD。
 5. **Android 版本更新**：替換 `assets/downloads/` 的 APK 檔名與版本（HTML 內的 `v1.2.1` 文字、`data-*`、`android-meta`、JSON-LD），並同步更新 `a[download]` 的檔名。
 
 ---
@@ -108,7 +108,7 @@ giant-apps/
 | 頁首導覽 | 桌機版（> 1020px）顯示完整導覽；≤ 1020px 切換為漢堡選單（含遮罩、`Esc` 關閉、點連結自動收合、鎖定背景捲動）。捲動時有進度條、列高縮小、目前區段高亮。 |
 | 首頁主視覺 | 左側文案＋右側 Windows 視窗畫面與 Android 手機 mockup（純 CSS/容器查詢繪製的百業倉儲介面示意）＋浮動徽章。 |
 | 服務卡片 | 4 張卡片（網站架設／App 開發／客製化系統／設計與維運）。點「聊聊…」會跳到聯絡區，**自動勾選對應主題**並高亮表單。 |
-| 產品作品 | 深色區塊＋ Windows／Android 分頁（支援滑鼠與鍵盤 `←` `→` `Home` `End`）。產品標題簡介提供「立即下載 Windows 免費版」直接下載按鈕；Windows 分頁：6 張截圖縮圖切換、上／下一張循環播放、點大圖或右上角放大鈕開啟燈箱（`Esc` 關閉、`←` `→` 切換、可點背景關閉、焦點還原），並提供 Windows 免費版 ZIP 下載與完整版聯絡入口。Android 分頁：APK 直接下載、Windows 免費版下載、功能清單與方案說明。 |
+| 產品作品 | 深色區塊＋ Windows／Android 分頁（支援滑鼠與鍵盤 `←` `→` `Home` `End`）。產品標題簡介提供「下載 Windows 免費版」與「下載 Android 免費版」直接下載按鈕；Windows 分頁：6 張截圖縮圖切換、上／下一張循環播放、點大圖或右上角放大鈕開啟燈箱（`Esc` 關閉、`←` `→` 切換、可點背景關閉、焦點還原），並提供 Windows 免費版 ZIP 下載與完整版聯絡入口。Android 分頁：Android 免費版 APK 直接下載、Windows 免費版下載、功能清單與方案說明。 |
 | 更多作品 | 「NEXT UP」區塊文案與 CTA 可日後直接複製卡片新增作品。 |
 | 合作流程／關於／FAQ | 4 步驟流程、價值觀卡片、6 題 FAQ（一次只展開一題）。 |
 | 聯絡表單 | **無後端**。送出時驗證必填欄位，組成需求內容後以 `mailto:` 開啟使用者的郵件程式（收件人為 `SITE_CONFIG.email`，即 `gw670108@gmail.com`）；同時在表單下方顯示狀態與「複製需求內容」按鈕。若複製 API 不可用，會自動選取需求內容並提示按 `Ctrl+C`／`⌘+C`。表單下方的備註也提供 Email 與 LINE 連結。 |

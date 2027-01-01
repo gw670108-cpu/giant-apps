@@ -313,11 +313,18 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 16px;
+  gap: 10px 12px;
   margin-top: 18px;
 }
 
+.work-download .btn {
+  height: 50px;
+  padding: 0 18px;
+  font-size: 0.94rem;
+}
+
 .work-download-note {
+  flex-basis: 100%;
   font-size: 0.78rem;
   line-height: 1.6;
   color: rgba(246, 242, 233, 0.55);
