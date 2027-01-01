@@ -440,6 +440,11 @@
     line-height: 1.85;
   }
 
+  .work-download .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
   .screen-dots {
     display: none;
   }

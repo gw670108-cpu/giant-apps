@@ -309,6 +309,20 @@
   color: var(--gold);
 }
 
+.work-download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 18px;
+}
+
+.work-download-note {
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: rgba(246, 242, 233, 0.55);
+}
+
 /* ----- Platform tabs ----- */
 .platform-tabs {
   display: inline-flex;
