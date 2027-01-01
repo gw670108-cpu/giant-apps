@@ -639,6 +639,53 @@
   color: rgba(246, 242, 233, 0.42);
 }
 
+.win-cta {
+  display: grid;
+  gap: 14px;
+  margin: 18px 8px 4px;
+  padding: clamp(18px, 2.4vw, 26px);
+  border: 1px solid rgba(255, 90, 31, 0.3);
+  border-radius: 18px;
+  background: linear-gradient(100deg, rgba(255, 90, 31, 0.15), rgba(244, 183, 64, 0.05));
+}
+
+.win-cta-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-family: var(--font-en);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--orange);
+}
+
+.win-cta h3 {
+  margin: 0;
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  font-weight: 900;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--paper);
+}
+
+.win-cta-copy p {
+  max-width: 780px;
+  margin: 8px 0 0;
+  font-size: 0.92rem;
+  line-height: 1.85;
+  color: rgba(246, 242, 233, 0.72);
+}
+
+.win-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.win-cta .android-meta {
+  margin: 0 !important;
+}
+
 /* ----- Android showcase ----- */
 .android-showcase {
   position: relative;

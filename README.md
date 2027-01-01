@@ -52,7 +52,8 @@ giant-apps/
    │  ├─ og-cover.png            # 1200×630 社群分享封面
    │  └─ work/*.webp             # 6 張 Windows 版實拍截圖（1200px 寬）
    └─ downloads/
-      └─ baiye-warehouse-v1.2.1.apk   # 百業倉儲 Android v1.2.1（約 4 MB）
+      ├─ baiye-warehouse-v1.2.1.apk   # 百業倉儲 Android v1.2.1（約 4 MB）
+      └─ baiye-warehouse-windows-free-v1.2.1.zip  # Windows 免費版 v1.2.1（約 12 MB）
 ```
 
 ---
@@ -64,7 +65,7 @@ giant-apps/
 1. **網域**：目前線上網址是 GitHub Pages 的 `https://gw670108-cpu.github.io/giant-apps/`，已寫入 `index.html` 的 `canonical`、`og:url`、`og:image`、`twitter:image` 與 JSON-LD `url`。日後改用自訂網域（例如 `giantapps.tw`）時，請把 `index.html` 內這 5 處網址一起換掉，並在 repo 的 Settings → Pages 設定 Custom domain。
 2. **社群分享網址已是完整網址**：`og:image`、`twitter:image` 已指向 `https://gw670108-cpu.github.io/giant-apps/assets/img/og-cover.png`（1200×630）。若改了網域，記得同步更新。
 3. **補上隱私權政策／服務條款頁面**：目前沒有隱私權頁面；若要把 Android App 上架 Google Play，或網站會投放廣告、收集分析數據，請先補上。
-4. **Windows 版下載**：目前工作區沒有 Windows 安裝檔，因此 Windows 版以「實拍畫面 + 預約 Windows 版示範（帶入表單）」呈現。日後有安裝檔時，可放到 `assets/downloads/`，再在 Windows 分頁加入下載按鈕。
+4. **Windows 版下載**：已放上 `assets/downloads/baiye-warehouse-windows-free-v1.2.1.zip`，Windows 分頁與 Android 分頁皆提供下載按鈕；Windows 免費版為獨立資料夾、獨立 exe，內建 10 款商品上限與首次啟動示範資料。更新版本時替換 ZIP、HTML 內的版本文字、`a[download]` 與 JSON-LD。
 5. **Android 版本更新**：替換 `assets/downloads/` 的 APK 檔名與版本（HTML 內的 `v1.2.1` 文字、`data-*`、`android-meta`、JSON-LD），並同步更新 `a[download]` 的檔名。
 
 ---
@@ -99,9 +100,9 @@ giant-apps/
 | 頁首導覽 | 桌機版（> 1020px）顯示完整導覽；≤ 1020px 切換為漢堡選單（含遮罩、`Esc` 關閉、點連結自動收合、鎖定背景捲動）。捲動時有進度條、列高縮小、目前區段高亮。 |
 | 首頁主視覺 | 左側文案＋右側 Windows 視窗畫面與 Android 手機 mockup（純 CSS/容器查詢繪製的百業倉儲介面示意）＋浮動徽章。 |
 | 服務卡片 | 4 張卡片（網站架設／App 開發／客製化系統／設計與維運）。點「聊聊…」會跳到聯絡區，**自動勾選對應主題**並高亮表單。 |
-| 產品作品 | 深色區塊＋ Windows／Android 分頁（支援滑鼠與鍵盤 `←` `→` `Home` `End`）。Windows 分頁：6 張截圖縮圖切換、上／下一張循環播放、點大圖或右上角放大鈕開啟燈箱（`Esc` 關閉、`←` `→` 切換、可點背景關閉、焦點還原）。Android 分頁：APK 直接下載、功能清單、方案說明、預約 Windows 版示範（帶入表單）。 |
+| 產品作品 | 深色區塊＋ Windows／Android 分頁（支援滑鼠與鍵盤 `←` `→` `Home` `End`）。Windows 分頁：6 張截圖縮圖切換、上／下一張循環播放、點大圖或右上角放大鈕開啟燈箱（`Esc` 關閉、`←` `→` 切換、可點背景關閉、焦點還原），並提供 Windows 免費版 ZIP 下載與完整版聯絡入口。Android 分頁：APK 直接下載、Windows 免費版下載、功能清單與方案說明。 |
 | 更多作品 | 「NEXT UP」區塊文案與 CTA 可日後直接複製卡片新增作品。 |
-| 合作流程／關於／FAQ | 4 步驟流程、價值觀卡片、5 題 FAQ（一次只展開一題）。 |
+| 合作流程／關於／FAQ | 4 步驟流程、價值觀卡片、6 題 FAQ（一次只展開一題）。 |
 | 聯絡表單 | **無後端**。送出時驗證必填欄位，組成需求內容後以 `mailto:` 開啟使用者的郵件程式（收件人為 `SITE_CONFIG.email`，即 `gw670108@gmail.com`）；同時在表單下方顯示狀態與「複製需求內容」按鈕。若複製 API 不可用，會自動選取需求內容並提示按 `Ctrl+C`／`⌘+C`。表單下方的備註也提供 Email 與 LINE 連結。 |
 | 其他 | 聯絡區可直接複製 Email 與 LINE ID（`gw670108`），LINE ID 另連到好友連結 `https://line.me/ti/p/~gw670108`；頁尾同步列出 Email 與 LINE；回到頁首按鈕、Toast 提示、跳至主要內容（skip link）、`prefers-reduced-motion` 減少動態效果、JSON-LD 結構化資料（含 `email` 與 LINE `sameAs`）。 |
 
@@ -123,6 +124,7 @@ giant-apps/
 
 - **Windows 版截圖**：`deepseek-harness/default-workspace/inventory-app/docs/` 的實拍 PNG，轉成 1200px 寬 WebP（quality 84）放在 `assets/img/work/`，檔名：`dashboard`、`products`、`sale-variant`、`stocktake`、`sales`、`settings`。
 - **Android APK**：`百業倉儲-v1.2.1/百業倉儲-v1.2.1.apk`，重新命名為 `assets/downloads/baiye-warehouse-v1.2.1.apk`（4,145,022 bytes）。版本資訊：v1.2.1、Android 7.0（API 24）以上、套件名稱 `com.baiye.warehouse`。
+- **Windows 免費版 ZIP**：`inventory-app/tools/build_windows_free.py` 建置，來源輸出資料夾 `C:\Users\user\Documents\百業倉儲-免費版-v1.2.1\`，網站檔名 `assets/downloads/baiye-warehouse-windows-free-v1.2.1.zip`（約 12.7 MB）。版本資訊：v1.2.1、Windows 10／11 64 位元、免安裝單一 exe；免費版最多 10 款商品，JSON 備份還原免費，完整版解鎖不限商品數／照片／CSV 匯出。
 - **App 圖示**：`百業倉儲-v1.2.1/store-icon-512.png` → `assets/img/baiye-icon.png`。
 - **品牌標誌／favicon／OG 封面**：本站自製（`logo-mark.svg`、`favicon.svg`、`logo-512.png`、`apple-touch-icon.png`、`og-cover.png` 1200×630）。
 - **字體**：Google Fonts 的 Archivo 與 Noto Sans TC（SIL Open Font License）。沒有網路時會退回系統字體（微軟正黑體／PingFang TC 等），版面仍可正常使用。
@@ -134,7 +136,7 @@ giant-apps/
 
 - [x] 全站聯絡方式已改為實際 Email `gw670108@gmail.com` 與 LINE ID `gw670108`，且沒有殘留舊佔位信箱（可搜尋 `hello@giantapps.tw` 確認）。
 - [x] `og:url`、`og:image`、`twitter:image`、`canonical` 已改為完整線上網址（`https://gw670108-cpu.github.io/giant-apps/`）。
-- [ ] 已確認 APK 下載連結與版本文字一致（`assets/downloads/baiye-warehouse-v1.2.1.apk`）。
+- [x] 已確認 Android APK 與 Windows 免費版 ZIP 下載連結與版本文字一致（`assets/downloads/baiye-warehouse-v1.2.1.apk`、`assets/downloads/baiye-warehouse-windows-free-v1.2.1.zip`）。
 - [ ] 已在手機（iOS Safari／Android Chrome）與桌機瀏覽器實際看過版面、選單、表單與燈箱。
 - [ ] 若要上架 Google Play，已補上隱私權政策頁與正式網域。
 - [ ] 用真實信箱測試過表單：送出後郵件程式的收件人、主旨、內容是否正確（收件人應為 `gw670108@gmail.com`）。
@@ -148,7 +150,7 @@ giant-apps/
 ### 已經內建
 - `title`、`description`、`keywords`、`robots`（`index, follow, max-image-preview:large`）、`googlebot`、`canonical`。
 - Open Graph／Twitter Card：`og:url`、`og:image`（1200×630 絕對網址）、`og:image:alt`、`twitter:image:alt`。
-- JSON-LD 結構化資料（`@graph`）：`Organization`（含 logo、email、LINE）、`WebSite`、`WebPage`、`SoftwareApplication`（百業倉儲，含版本、作業系統、功能清單、APK 下載網址）、`FAQPage`（5 題，與頁面文字一致）。
+- JSON-LD 結構化資料（`@graph`）：`Organization`（含 logo、email、LINE）、`WebSite`、`WebPage`、`SoftwareApplication`（百業倉儲，含版本、作業系統、功能清單、Windows 免費版 ZIP 與 Android APK 下載網址）、`FAQPage`（6 題，與頁面文字一致）。
 - `sitemap.xml`（首頁網址）、`apple-touch-icon.png`；真正生效的 `robots.txt` 在根目錄 repo `gw670108-cpu.github.io`（指向本頁 sitemap 並阻擋 APK 被當網頁收錄），`giant-apps/robots.txt` 只是備份；`https://gw670108-cpu.github.io/` 會自動轉址到本頁。
 - 全站文字都在 HTML 內（非 JS 產生），只有一個 `h1`，圖片有 `alt`、`width`、`height`。
 

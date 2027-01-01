@@ -97,7 +97,7 @@
           "height": 630
         },
         "datePublished": "2026-12-28",
-        "dateModified": "2026-12-28"
+        "dateModified": "2027-01-01"
       },
       {
         "@type": "SoftwareApplication",
@@ -110,8 +110,11 @@
         "description": "為實體門市打造的離線庫存與銷售管理工具。從商品建檔、顏色尺碼庫存、銷售結帳、盤點到低庫存通知，Windows 與 Android 雙平台一次到位。",
         "url": "https://gw670108-cpu.github.io/giant-apps/#work",
         "image": "https://gw670108-cpu.github.io/giant-apps/assets/img/baiye-icon.png",
-        "downloadUrl": "https://gw670108-cpu.github.io/giant-apps/assets/downloads/baiye-warehouse-v1.2.1.apk",
-        "featureList": ["顏色 × 尺碼矩陣", "銷售結帳", "盤點作業", "低庫存通知", "條碼掃描", "備份與匯出"],
+        "downloadUrl": [
+          "https://gw670108-cpu.github.io/giant-apps/assets/downloads/baiye-warehouse-windows-free-v1.2.1.zip",
+          "https://gw670108-cpu.github.io/giant-apps/assets/downloads/baiye-warehouse-v1.2.1.apk"
+        ],
+        "featureList": ["顏色 × 尺碼矩陣", "銷售結帳", "盤點作業", "低庫存通知", "條碼掃描", "JSON 備份與還原", "完整版商品照片與 CSV 匯出"],
         "publisher": { "@id": "https://gw670108-cpu.github.io/giant-apps/#organization" }
       },
       {
@@ -143,6 +146,11 @@
             "@type": "Question",
             "name": "專案完成後，還能請你們修改或維護嗎？",
             "acceptedAnswer": { "@type": "Answer", "text": "可以。我們提供上線後的調整、除錯、版本更新與延伸開發；合作方式可依需求採單次專案、按月維護或長期技術夥伴，一開始就會把維護方式說明白。" }
+          },
+          {
+            "@type": "Question",
+            "name": "百業倉儲免費版和完整版有什麼不同？",
+            "acceptedAnswer": { "@type": "Answer", "text": "Windows 與 Android 免費版皆可免費下載使用，最多 10 款商品，包含顏色尺碼庫存、銷售結帳、盤點、條碼掃描、低庫存通知與 JSON 備份還原；專業版解鎖不限商品數、商品照片與 CSV 匯出。Windows 免費版使用獨立資料夾，不與完整版資料共用。" }
           }
         ]
       }
@@ -410,7 +418,7 @@
           <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span>PRODUCT<span class="eyebrow-slash">/</span>產品作品</p>
           <div class="work-title-row">
             <h2>百業倉儲</h2>
-            <span class="version-chip"><i></i>Android v1.2.1 推出中</span>
+            <span class="version-chip"><i></i>Windows / Android v1.2.1 開放下載</span>
           </div>
           <p class="work-en">BAIYE WAREHOUSE<span>庫存 × 銷售 × 盤點</span></p>
         </div>
@@ -498,12 +506,25 @@
             </button>
             <button class="thumb" type="button" data-slide="5"
               data-full="assets/img/work/settings.webp" data-title="設定與備份"
-              data-desc="商店資訊、低庫存通知、ZIP 備份與 CSV 匯出，資料掌握在自己手上。"
+              data-desc="商店資訊、低庫存通知、JSON 備份與還原；完整版另支援 ZIP 備份與 CSV 匯出，資料掌握在自己手上。"
               data-alt="百業倉儲設定頁面，包含商店資訊、通知設定、資料備份與匯出功能">
               <img src="assets/img/work/settings.webp" alt="" loading="lazy" width="1200" height="803"><span>設定與備份</span>
             </button>
           </div>
           <p class="gallery-note">Windows 版介面實拍・點擊大圖可放大檢視</p>
+
+          <div class="win-cta" data-reveal>
+            <div class="win-cta-copy">
+              <span class="win-cta-label">WINDOWS FREE EDITION ・ v1.2.1</span>
+              <h3>Windows 免費版，直接下載。</h3>
+              <p>免安裝、免 Python，解壓縮就能使用。免費版最多 10 款商品，含顏色尺碼庫存、銷售結帳、盤點、條碼掃描、低庫存通知與 JSON 備份還原；專業版可解鎖不限商品數、商品照片與 CSV 匯出。免費版使用獨立資料夾，不與完整版資料共用。</p>
+            </div>
+            <div class="win-cta-actions">
+              <a class="btn btn-orange" href="assets/downloads/baiye-warehouse-windows-free-v1.2.1.zip" download="百業倉儲-免費版-v1.2.1.zip"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>下載 Windows 免費版</a>
+              <a class="btn btn-ghost-light" href="#contact" data-interest="百業倉儲" data-message="我想了解《百業倉儲》Windows 完整版，請與我聯繫。">了解 Windows 完整版<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            </div>
+            <p class="android-meta">v1.2.1 ・ Windows 10／11 ・ ZIP 約 12 MB ・ 免費版獨立資料夾，首次啟動載入 10 款示範商品<br><span>下載後解壓縮，雙擊「百業倉儲-免費版-v1.2.1.exe」即可使用。</span></p>
+          </div>
         </div>
       </div>
 
@@ -573,9 +594,9 @@
             </ul>
             <div class="android-cta">
               <a class="btn btn-orange" href="assets/downloads/baiye-warehouse-v1.2.1.apk" download="百業倉儲-v1.2.1.apk"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>下載 Android APK</a>
-              <a class="btn btn-ghost-light" href="#contact" data-interest="百業倉儲" data-message="我想預約《百業倉儲》Windows 版示範，請與我聯繫。">預約 Windows 版示範<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+              <a class="btn btn-ghost-light" href="assets/downloads/baiye-warehouse-windows-free-v1.2.1.zip" download="百業倉儲-免費版-v1.2.1.zip"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>下載 Windows 免費版</a>
             </div>
-            <p class="android-meta">v1.2.1 ・ Android 7.0 以上 ・ APK 約 4 MB<br>直接安裝 APK 時，需允許「安裝未知來源應用程式」。<br><span>《百業倉儲》亦提供 Windows 版，歡迎預約線上示範。</span></p>
+            <p class="android-meta">v1.2.1 ・ Android 7.0 以上 ・ APK 約 4 MB<br>直接安裝 APK 時，需允許「安裝未知來源應用程式」。<br><span>《百業倉儲》Windows 免費版同步開放下載；完整版資訊歡迎聯絡我們。</span></p>
           </div>
         </div>
       </div>
@@ -608,7 +629,7 @@
         <article class="feature-card" data-reveal>
           <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-bell"></use></svg></span>
           <h4>低庫存通知</h4>
-          <p>低於安全庫存自動提醒，補貨清單一鍵匯出，不必等到缺貨才發現。</p>
+          <p>低於安全庫存自動提醒，完整版可一鍵匯出補貨清單，不必等到缺貨才發現。</p>
         </article>
         <article class="feature-card" data-reveal style="--delay:.06s">
           <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-scan"></use></svg></span>
@@ -618,7 +639,7 @@
         <article class="feature-card" data-reveal style="--delay:.12s">
           <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-database"></use></svg></span>
           <h4>備份與匯出</h4>
-          <p>資料存在本機；JSON／ZIP 備份、CSV 報表匯出，資料自己掌握。</p>
+          <p>資料存在本機；JSON 備份與還原免費使用，完整版另支援 ZIP 備份與 CSV 報表匯出。</p>
         </article>
       </div>
 
@@ -750,6 +771,10 @@
         <details class="faq-item">
           <summary>專案完成後，還能請你們修改或維護嗎？<span class="faq-icon" aria-hidden="true"></span></summary>
           <div class="faq-answer"><p>可以。我們提供上線後的調整、除錯、版本更新與延伸開發；合作方式可依需求採單次專案、按月維護或長期技術夥伴，一開始就會把維護方式說明白。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>百業倉儲免費版和完整版有什麼不同？<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Windows 與 Android 免費版皆可免費下載使用，最多 10 款商品，包含顏色尺碼庫存、銷售結帳、盤點、條碼掃描、低庫存通知與 JSON 備份還原；專業版解鎖不限商品數、商品照片與 CSV 匯出。Windows 免費版使用獨立資料夾，不與完整版資料共用。</p></div>
         </details>
       </div>
     </div>
