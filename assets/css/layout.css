@@ -378,6 +378,19 @@
   color: var(--muted);
 }
 
+.faq-answer a {
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.faq-answer a:hover {
+  color: var(--orange-dark);
+}
+
 /* ==========================================================================
    Contact
    ========================================================================== */
